@@ -1,9 +1,13 @@
 #!/usr/bin/env node
 import fs from "node:fs";
 import path from "node:path";
+import { pathToFileURL } from "node:url";
 
 const DEFAULT_TARGET = "https://thedevilsaidictionary.com";
 const LOCAL_TARGET = "http://localhost:3000";
+const RELEASE_MAX_ATTEMPTS = 7;
+const RELEASE_INITIAL_DELAY_MS = 2_000;
+const RELEASE_MAX_DELAY_MS = 10_000;
 const CLOUDFLARE_ERROR_PATTERNS = [
   /error\s*1102/i,
   /worker exceeded/i,
@@ -104,6 +108,111 @@ function assertJsonField(label, observed, expected) {
   }
 }
 
+function sleep(delayMs) {
+  return new Promise((resolve) => setTimeout(resolve, delayMs));
+}
+
+function cacheBustedPath(pathname, attempt) {
+  const separator = pathname.includes("?") ? "&" : "?";
+  return `${pathname}${separator}production-release=${Date.now()}-${attempt}`;
+}
+
+export async function retryWithBackoff(
+  operation,
+  {
+    label = "Verification",
+    maxAttempts = RELEASE_MAX_ATTEMPTS,
+    initialDelayMs = RELEASE_INITIAL_DELAY_MS,
+    maxDelayMs = RELEASE_MAX_DELAY_MS,
+    sleepFn = sleep,
+    onRetry = ({ attempt, delayMs, error }) => {
+      console.warn(
+        `${label} attempt ${attempt} did not see the deployed release yet: ${error.message}. ` +
+          `Retrying in ${delayMs}ms.`,
+      );
+    },
+  } = {},
+) {
+  let lastError;
+
+  for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
+    try {
+      return await operation(attempt);
+    } catch (error) {
+      lastError = error instanceof Error ? error : new Error(String(error));
+
+      if (attempt === maxAttempts) {
+        break;
+      }
+
+      const delayMs = Math.min(
+        initialDelayMs * 2 ** (attempt - 1),
+        maxDelayMs,
+      );
+      onRetry({ attempt, delayMs, error: lastError });
+      await sleepFn(delayMs);
+    }
+  }
+
+  throw new Error(
+    `${label} did not match the deployed release after ${maxAttempts} attempts: ${lastError?.message ?? "unknown error"}`,
+  );
+}
+
+export async function waitForExpectedRelease({
+  origin,
+  expectedCatalog,
+  expectedMobileManifest,
+  expectedEntryCount,
+  fetcher = fetchText,
+  retryOptions,
+}) {
+  return retryWithBackoff(
+    async (attempt) => {
+      const home = await fetcher(origin, cacheBustedPath("/", attempt));
+      assertIncludes("Homepage", home.body, "The Devil");
+      assertIncludes("Homepage", home.body, "Word of the day");
+      assertIncludes("Homepage", home.body, expectedEntryCount);
+      assertIncludes("Homepage", home.body, "AI terms arrive overdressed");
+
+      const catalogVersion = await fetcher(
+        origin,
+        cacheBustedPath("/catalog/version.json", attempt),
+      );
+      const observedCatalog = JSON.parse(catalogVersion.body);
+      assertJsonField("Catalog version", observedCatalog.version, expectedCatalog.version);
+      assertJsonField("Catalog path", observedCatalog.path, expectedCatalog.path);
+
+      const mobileManifest = await fetcher(
+        origin,
+        cacheBustedPath("/mobile-catalog/manifest.json", attempt),
+      );
+      const observedMobileManifest = JSON.parse(mobileManifest.body);
+      assertJsonField(
+        "Mobile catalog version",
+        observedMobileManifest.catalogVersion,
+        expectedMobileManifest.catalogVersion,
+      );
+      assertJsonField(
+        "Mobile entry count",
+        observedMobileManifest.entryCount,
+        expectedMobileManifest.entryCount,
+      );
+      assertJsonField(
+        "Mobile snapshot path",
+        observedMobileManifest.snapshotPath,
+        expectedMobileManifest.snapshotPath,
+      );
+
+      return { home, catalogVersion, mobileManifest };
+    },
+    {
+      label: "Production release",
+      ...retryOptions,
+    },
+  );
+}
+
 async function main() {
   const args = parseArgs(process.argv.slice(2));
 
@@ -122,28 +231,18 @@ async function main() {
 
   console.log(`Verifying public web surface at ${origin}.`);
 
-  const home = await fetchText(origin, "/");
-  assertIncludes("Homepage", home.body, "The Devil");
-  assertIncludes("Homepage", home.body, "Word of the day");
-  assertIncludes("Homepage", home.body, expectedEntryCount);
-  assertIncludes("Homepage", home.body, "AI terms arrive overdressed");
+  await waitForExpectedRelease({
+    origin,
+    expectedCatalog,
+    expectedMobileManifest,
+    expectedEntryCount,
+  });
 
   for (let index = 1; index <= 10; index += 1) {
     const cacheBustedHome = await fetchText(origin, `/?production-smoke=${index}`);
     assertIncludes(`Homepage smoke ${index}`, cacheBustedHome.body, "The Devil");
     assertIncludes(`Homepage smoke ${index}`, cacheBustedHome.body, "Word of the day");
   }
-
-  const catalogVersion = await fetchText(origin, "/catalog/version.json");
-  const observedCatalog = JSON.parse(catalogVersion.body);
-  assertJsonField("Catalog version", observedCatalog.version, expectedCatalog.version);
-  assertJsonField("Catalog path", observedCatalog.path, expectedCatalog.path);
-
-  const mobileManifest = await fetchText(origin, "/mobile-catalog/manifest.json");
-  const observedMobileManifest = JSON.parse(mobileManifest.body);
-  assertJsonField("Mobile catalog version", observedMobileManifest.catalogVersion, expectedMobileManifest.catalogVersion);
-  assertJsonField("Mobile entry count", observedMobileManifest.entryCount, expectedMobileManifest.entryCount);
-  assertJsonField("Mobile snapshot path", observedMobileManifest.snapshotPath, expectedMobileManifest.snapshotPath);
 
   for (const slug of smokeSlugs) {
     const entry = await fetchText(origin, `/dictionary/${slug}`);
@@ -157,7 +256,12 @@ async function main() {
   console.log(`  checked entries ${smokeSlugs.join(", ")}`);
 }
 
-main().catch((error) => {
-  console.error(`verify-production-web: ${error instanceof Error ? error.message : String(error)}`);
-  process.exit(1);
-});
+const isDirectRun =
+  Boolean(process.argv[1]) && import.meta.url === pathToFileURL(process.argv[1]).href;
+
+if (isDirectRun) {
+  main().catch((error) => {
+    console.error(`verify-production-web: ${error instanceof Error ? error.message : String(error)}`);
+    process.exit(1);
+  });
+}
