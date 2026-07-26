@@ -1,0 +1,58 @@
+---
+title: "Copilot cloud agent"
+slug: "copilot-cloud-agent"
+letter: "C"
+categories:
+  - "Product and vendor terms"
+  - "Agents and workflows"
+  - "Infrastructure and deployment"
+aliases:
+  - "GitHub Copilot cloud agent"
+  - "Copilot coding agent"
+devilDefinition: |
+  A coding task assigned to the cloud, returning later as a pull request and several new reasons to read it.
+plainDefinition: |
+  Copilot cloud agent is GitHub's asynchronous background coding agent. A user assigns it an issue from GitHub or an integrated service such as Linear; it analyses the task, works in an isolated cloud environment, streams progress, and opens a pull request for human review.
+whyExists: |
+  Some software tasks take longer than an interactive completion or chat session and benefit from an environment where the agent can inspect a repository, run commands, make changes, and report back without occupying the user's machine or foreground attention.
+misuse: |
+  Cloud execution is often translated into autonomous ownership. The agent still depends on issue quality, repository instructions, permissions, environment setup, tests, and review. A pull request is a proposed change, not evidence that the issue is solved, and integration with Linear changes where work is assigned rather than what the agent can safely infer.
+practicalMeaning: |
+  Teams define repository guidance, select models and branches, restrict credentials, assign bounded issues, watch progress, and review the resulting diff and checks. They also decide which failures return to the agent, which require a person, and whether the isolated environment can reproduce the real system well enough to support the claim.
+example: |
+  "The Copilot cloud agent closed the distance between issue and pull request, leaving review exactly where governance had hidden it."
+askNext:
+  - "What repository guidance, model, branch, and environment will the agent use?"
+  - "Which credentials and network resources are available in the isolated environment?"
+  - "Who verifies the tests, behavioural outcome, and pull-request scope?"
+related:
+  - "coding-agent"
+  - "background-mode"
+  - "microsoft-copilot"
+seeAlso:
+  - "GitHub Copilot"
+  - "Linear agent integration"
+difficulty: "intermediate"
+technicalDepth: "medium"
+hypeLevel: "high"
+isVendorTerm: true
+publishedAt: "2026-07-26"
+updatedAt: "2026-07-26"
+warningLabel: "Asynchronous work still needs synchronous accountability."
+vendorReferences:
+  - "GitHub"
+  - "GitHub Copilot"
+  - "Linear"
+tags:
+  - "coding-agent"
+  - "cloud-agent"
+  - "pull-requests"
+  - "background-work"
+misunderstoodScore: 4
+translations:
+  - label: "workflow meaning"
+    text: "Assign a bounded coding issue to a hosted agent and review the pull request it returns."
+diagram: "agent-loop"
+---
+
+The agent-loop diagram is used because the product cycles through issue context, repository actions, checks, progress, and review rather than stopping at code generation.

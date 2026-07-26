@@ -1,0 +1,56 @@
+---
+title: "Frontier-Bench"
+slug: "frontier-bench"
+letter: "F"
+categories:
+  - "Safety and evaluation"
+  - "Agents and workflows"
+  - "Product and vendor terms"
+aliases:
+  - "FRONTIER-BENCH"
+  - "Terminal-Bench 3.0"
+devilDefinition: |
+  The successor to Terminal-Bench, renamed so the tasks may move with the frontier while comparisons attempt to remain seated.
+plainDefinition: |
+  Frontier-Bench is an evolving benchmark for difficult, diverse agent tasks and the successor project to Terminal-Bench. It runs through the Harbor framework, reports task-resolution rates by agent and model, and expects repeated oracle and model trials in sandboxed environments.
+whyExists: |
+  Static agent benchmarks saturate, accumulate task defects, and lose contact with the systems they are meant to distinguish. Frontier-Bench is designed to add and review demanding tasks over time so the evaluation can continue measuring work near the current capability frontier.
+misuse: |
+  The former Terminal-Bench 3.0 name invites direct comparison with Terminal-Bench 2.1 even though the successor has an evolving task set and a different identity. A leaderboard resolution rate is also narrowed evidence: it depends on the task version, agent harness, model, reasoning effort, sandbox, trial count, oracle reliability, and public trajectories.
+practicalMeaning: |
+  Record the exact dataset version, agent, model, configuration, environment, concurrency, and repeated-trial protocol. Run oracle solutions several times to detect flaky tasks, inspect task-level results and trajectories, and avoid presenting a moving benchmark as a permanent measure of general software-engineering ability.
+example: |
+  "Frontier-Bench moved the benchmark with the frontier, requiring the footnotes to develop locomotion as well."
+askNext:
+  - "Which Frontier-Bench dataset version and task set produced this score?"
+  - "Were oracle and model runs repeated in the same sandbox configuration?"
+  - "Are task trajectories, failures, and review decisions available for inspection?"
+related:
+  - "terminal-bench-2-1"
+  - "eval-harness"
+  - "agent-reliability"
+seeAlso:
+  - "Harbor"
+  - "Terminal-Bench"
+difficulty: "advanced"
+technicalDepth: "high"
+hypeLevel: "medium"
+isVendorTerm: false
+publishedAt: "2026-07-26"
+updatedAt: "2026-07-26"
+warningLabel: "An evolving task set needs versioned claims, not timeless leaderboard prose."
+vendorReferences:
+  - "Harbor Framework"
+  - "Laude Institute"
+tags:
+  - "benchmark"
+  - "agents"
+  - "terminal"
+  - "evaluation"
+misunderstoodScore: 4
+translations:
+  - label: "evaluation meaning"
+    text: "A versioned, evolving successor to Terminal-Bench for tracking difficult agent work near the frontier."
+---
+
+No built-in diagram is attached because the important mental model is benchmark evolution, task review, repeated trials, and versioned comparison rather than a single agent execution loop.

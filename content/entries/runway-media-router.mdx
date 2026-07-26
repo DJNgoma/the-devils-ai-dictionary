@@ -1,0 +1,57 @@
+---
+title: "Runway Media Router"
+slug: "runway-media-router"
+letter: "R"
+categories:
+  - "Product and vendor terms"
+  - "Infrastructure and deployment"
+  - "Model usage"
+aliases:
+  - "Media Router"
+  - "Runway model router"
+devilDefinition: |
+  A switchboard for generative media, because choosing the fashionable model by hand was beginning to resemble work.
+plainDefinition: |
+  Runway Media Router is a Runway Dev service that selects an image, video, or audio generation model for a request according to preferences such as quality, speed, cost, use case, or provider. It routes across Runway and third-party models behind one developer platform.
+whyExists: |
+  Generative-media models differ by modality, motion, composition, lip synchronisation, latency, price, policy, and provider. The leading choice changes quickly. A router lets a product express its priorities once and delegate repeated model evaluation and selection to an orchestration layer.
+misuse: |
+  Routing is marketed as if the objectively best model can be discovered from a universal score. Media quality is contextual, preferences can encode commercial or geopolitical choices, and the router's evaluations belong to the vendor operating the gateway. A successful route also says nothing about whether the generated asset is accurate, lawful, on-brand, or useful.
+practicalMeaning: |
+  Developers call one API, declare priorities and allowed providers, monitor which model was chosen, and compare cost, latency, failure, and output quality on their own traffic. Sensible deployments retain route logs, fallback rules, budget limits, safety checks, and a way to override the policy when the business context changes.
+example: |
+  "The Media Router selected the cheapest acceptable video model, after someone finally defined acceptable."
+askNext:
+  - "Which models and providers are eligible for this request?"
+  - "How are quality, speed, cost, safety, and provider preferences weighted?"
+  - "Can we audit the chosen route and compare it with a fixed-model baseline?"
+related:
+  - "model-routing"
+  - "model-router"
+  - "multimodal-api"
+seeAlso:
+  - "Generative media"
+  - "Runway Dev"
+difficulty: "intermediate"
+technicalDepth: "medium"
+hypeLevel: "high"
+isVendorTerm: true
+publishedAt: "2026-07-26"
+updatedAt: "2026-07-26"
+warningLabel: "The router optimises the policy it was given, not the outcome you forgot to define."
+vendorReferences:
+  - "Runway"
+  - "Runway Dev"
+tags:
+  - "model-routing"
+  - "generative-media"
+  - "multimodal"
+  - "inference"
+misunderstoodScore: 4
+translations:
+  - label: "infrastructure meaning"
+    text: "One media-generation API that chooses among models using an explicit routing policy."
+diagram: "model-routing"
+---
+
+The model-routing diagram directly represents the useful mental model: one request, a selection policy, several eligible models, and a routed result.

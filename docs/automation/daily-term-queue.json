@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-07-24T05:19:51.598Z",
+  "updatedAt": "2026-07-26T05:17:27.397Z",
   "items": [
     {
       "slug": "capability-overhang",
@@ -5967,6 +5967,146 @@
       ],
       "addedAt": "2026-07-24T05:20:00.000Z",
       "publishedAt": "2026-07-24T05:19:51.598Z"
+    },
+    {
+      "slug": "openai-micro",
+      "label": "OpenAI Micro",
+      "status": "published",
+      "notes": "OpenAI's first shipped hardware accessory, a Work Louder-built macropad with six assignable agent keys, six command keys, voice dictation, and status colours for ChatGPT and Codex; distinguish a programmable control surface from an agent or a new model.",
+      "diagramHint": "agent-loop",
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Product and vendor terms",
+        "Agents and workflows",
+        "Cultural terms"
+      ],
+      "relatedHints": [
+        "openai",
+        "chatgpt",
+        "codex"
+      ],
+      "addedAt": "2026-07-26T05:10:12.000Z",
+      "publishedAt": "2026-07-26T05:17:27.397Z"
+    },
+    {
+      "slug": "poke",
+      "label": "Poke",
+      "status": "published",
+      "notes": "A proactive personal agent that lives in messaging services, follows up without being summoned, and had handled more than 100 million messages in three months before Cognition acquired its maker in July 2026; keep personality, memory, and proactive behaviour separate from underlying model capability.",
+      "diagramHint": "agent-loop",
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Product and vendor terms",
+        "Agents and workflows",
+        "Cultural terms"
+      ],
+      "relatedHints": [
+        "proactive-agent",
+        "agent-memory",
+        "parasocial-software"
+      ],
+      "addedAt": "2026-07-26T05:10:12.000Z",
+      "publishedAt": "2026-07-26T05:17:27.397Z"
+    },
+    {
+      "slug": "attie",
+      "label": "Attie",
+      "status": "published",
+      "notes": "An AI research assistant built around Bluesky and the AT Protocol that searches public social conversation and other connected sources; frame it as a queryable view over an open social graph, not a neutral census of what the internet thinks.",
+      "diagramHint": "rag",
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Product and vendor terms",
+        "Retrieval and memory",
+        "Cultural terms"
+      ],
+      "relatedHints": [
+        "research-agent",
+        "multimodal-rag",
+        "publisher-disintermediation"
+      ],
+      "addedAt": "2026-07-26T05:10:12.000Z",
+      "publishedAt": "2026-07-26T05:17:27.397Z"
+    },
+    {
+      "slug": "runway-media-router",
+      "label": "Runway Media Router",
+      "status": "published",
+      "notes": "Runway Dev's routing layer for selecting among image, video, and audio models according to quality, speed, or cost; distinguish a vendor's policy-driven gateway from the models it routes and from a claim that one choice is universally best.",
+      "diagramHint": "model-routing",
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Product and vendor terms",
+        "Infrastructure and deployment",
+        "Model usage"
+      ],
+      "relatedHints": [
+        "model-routing",
+        "model-router",
+        "multimodal-api"
+      ],
+      "addedAt": "2026-07-26T05:10:12.000Z",
+      "publishedAt": "2026-07-26T05:17:27.397Z"
+    },
+    {
+      "slug": "copilot-cloud-agent",
+      "label": "Copilot cloud agent",
+      "status": "published",
+      "notes": "GitHub's asynchronous background coding agent, now assignable from Linear as well as GitHub; it analyses an issue, works in an isolated environment, streams progress, and opens a pull request, which is a delegated workflow rather than an autocomplete session.",
+      "diagramHint": "agent-loop",
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Product and vendor terms",
+        "Agents and workflows",
+        "Infrastructure and deployment"
+      ],
+      "relatedHints": [
+        "coding-agent",
+        "background-mode",
+        "microsoft-copilot"
+      ],
+      "addedAt": "2026-07-26T05:10:12.000Z",
+      "publishedAt": "2026-07-26T05:17:27.397Z"
+    },
+    {
+      "slug": "project-camellia",
+      "label": "Project Camellia",
+      "status": "published",
+      "notes": "OpenAI's announced AI infrastructure project in Effingham County, Georgia, paired with energy, jobs, community investment, and Codex-access commitments; separate a named data-centre development and its promises from capacity actually delivered or community benefits independently measured.",
+      "diagramHint": null,
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Infrastructure and deployment",
+        "Economics and operations of AI",
+        "Product and vendor terms"
+      ],
+      "relatedHints": [
+        "ai-data-centre",
+        "power-constrained-ai",
+        "national-ai-infrastructure"
+      ],
+      "addedAt": "2026-07-26T05:10:12.000Z",
+      "publishedAt": "2026-07-26T05:17:27.397Z"
+    },
+    {
+      "slug": "frontier-bench",
+      "label": "Frontier-Bench",
+      "status": "published",
+      "notes": "The agent-work benchmark formerly called Terminal-Bench 3.0, publishing task-resolution rates and designed to evolve as frontier agents improve; keep the renamed benchmark distinct from Terminal-Bench 2.1 and resist translating a leaderboard into general software-engineering competence.",
+      "diagramHint": null,
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Safety and evaluation",
+        "Agents and workflows",
+        "Product and vendor terms"
+      ],
+      "relatedHints": [
+        "terminal-bench-2-1",
+        "eval-harness",
+        "agent-reliability"
+      ],
+      "addedAt": "2026-07-26T05:10:12.000Z",
+      "publishedAt": "2026-07-26T05:17:27.397Z"
     }
   ]
 }
