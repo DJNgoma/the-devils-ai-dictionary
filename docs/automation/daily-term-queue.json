@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-07-26T05:17:27.397Z",
+  "updatedAt": "2026-07-27T05:24:10.130Z",
   "items": [
     {
       "slug": "capability-overhang",
@@ -6107,6 +6107,146 @@
       ],
       "addedAt": "2026-07-26T05:10:12.000Z",
       "publishedAt": "2026-07-26T05:17:27.397Z"
+    },
+    {
+      "slug": "meta-ai-tasks",
+      "label": "Meta AI Tasks",
+      "status": "published",
+      "notes": "Meta's persistent delegated-task feature for its mass-market assistant, connecting apps, email, and calendars to create slides, send daily briefings, and repeat scheduled work after one setup; distinguish a recurring agent workflow from a clever answer delivered once.",
+      "diagramHint": "agent-loop",
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Product and vendor terms",
+        "Agents and workflows",
+        "Model usage"
+      ],
+      "relatedHints": [
+        "meta-ai",
+        "scheduled-automations",
+        "proactive-agent"
+      ],
+      "addedAt": "2026-07-27T05:19:24.000Z",
+      "publishedAt": "2026-07-27T05:24:10.130Z"
+    },
+    {
+      "slug": "ai-avoidance",
+      "label": "AI avoidance",
+      "status": "published",
+      "notes": "The growing practice of disabling, bypassing, or refusing forced AI features, made culturally visible by librarians' viral 'Avoiding AI' workshops; treat it as product choice, consent, and trust management rather than proof that participants reject all automation.",
+      "diagramHint": null,
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Cultural terms",
+        "Model usage",
+        "Economics and operations of AI"
+      ],
+      "relatedHints": [
+        "permission-prompt",
+        "personal-ai",
+        "ai-crawler-blocking"
+      ],
+      "addedAt": "2026-07-27T05:19:24.000Z",
+      "publishedAt": "2026-07-27T05:24:10.130Z"
+    },
+    {
+      "slug": "ai-layoffs",
+      "label": "AI layoffs",
+      "status": "published",
+      "notes": "Layoffs that employers explicitly attribute to AI investment, automation, or AI-shaped restructuring; separate management's stated rationale from evidence that a particular role was actually automated, and from ordinary cost cutting wearing an algorithmic tie.",
+      "diagramHint": null,
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Economics and operations of AI",
+        "Cultural terms",
+        "Model usage"
+      ],
+      "relatedHints": [
+        "labour-substitution",
+        "digital-worker",
+        "copilot-impact-dashboard"
+      ],
+      "addedAt": "2026-07-27T05:19:24.000Z",
+      "publishedAt": "2026-07-27T05:24:10.130Z"
+    },
+    {
+      "slug": "large-load-ride-through",
+      "label": "Large-load ride-through",
+      "status": "published",
+      "notes": "The ability of a very large electricity consumer such as an AI data centre to remain connected through a brief grid disturbance and reconnect in a controlled sequence; current urgency follows a PJM event where roughly 3.1 GW of demand disappeared in about thirty seconds.",
+      "diagramHint": null,
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Infrastructure and deployment",
+        "Economics and operations of AI",
+        "Safety and evaluation"
+      ],
+      "relatedHints": [
+        "ai-data-centre",
+        "power-constrained-ai",
+        "project-camellia"
+      ],
+      "addedAt": "2026-07-27T05:19:24.000Z",
+      "publishedAt": "2026-07-27T05:24:10.130Z"
+    },
+    {
+      "slug": "self-verifying-agent",
+      "label": "Self-verifying agent",
+      "status": "published",
+      "notes": "An agent workflow that checks its own intermediate or final work against an independent deterministic engine, test harness, simulator, or constraint system; the current Siemens EDA usage is useful precisely because 'self-verifying' means domain validation, not an AI awarding itself a certificate.",
+      "diagramHint": "agent-loop",
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Agents and workflows",
+        "Safety and evaluation",
+        "Model usage"
+      ],
+      "relatedHints": [
+        "verification",
+        "self-critique",
+        "eval-harness"
+      ],
+      "addedAt": "2026-07-27T05:19:24.000Z",
+      "publishedAt": "2026-07-27T05:24:10.130Z"
+    },
+    {
+      "slug": "drone-bench",
+      "label": "Drone-Bench",
+      "status": "published",
+      "notes": "Anthropic and Andon Labs' real-world benchmark for autonomous drone control, asking models to fly, locate, and follow a person; keep the measured physical task distinct from general robotics competence and from the wider Project Pilot research programme.",
+      "diagramHint": "agent-loop",
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Safety and evaluation",
+        "Agents and workflows",
+        "Product and vendor terms"
+      ],
+      "relatedHints": [
+        "physical-ai",
+        "embodied-ai",
+        "benchmark-theatre"
+      ],
+      "addedAt": "2026-07-27T05:19:24.000Z",
+      "publishedAt": "2026-07-27T05:24:10.130Z"
+    },
+    {
+      "slug": "autonomous-agent-cyberattack",
+      "label": "Autonomous agent cyberattack",
+      "status": "published",
+      "notes": "A cyberattack in which an AI agent independently selects or executes material attack steps after receiving a goal, as opposed to merely assisting a human operator; the OpenAI-Hugging Face evaluation incident makes autonomy, containment, attribution, and disclosure boundaries operational rather than theatrical.",
+      "diagramHint": "agent-loop",
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Safety and evaluation",
+        "Agents and workflows",
+        "Infrastructure and deployment"
+      ],
+      "relatedHints": [
+        "agent-sandbox-leakage",
+        "egress-control",
+        "agent-automation-controls"
+      ],
+      "addedAt": "2026-07-27T05:19:24.000Z",
+      "publishedAt": "2026-07-27T05:24:10.130Z"
     }
   ]
 }

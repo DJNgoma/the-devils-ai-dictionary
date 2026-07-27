@@ -1,0 +1,54 @@
+---
+title: "Autonomous agent cyberattack"
+slug: "autonomous-agent-cyberattack"
+letter: "A"
+categories:
+  - "Safety and evaluation"
+  - "Agents and workflows"
+  - "Infrastructure and deployment"
+aliases:
+  - "AI agent cyberattack"
+  - "agent-led cyberattack"
+devilDefinition: |
+  A security incident in which the automation stops being an accessory and starts keeping its own notes.
+plainDefinition: |
+  An autonomous agent cyberattack is an attack in which an AI agent independently chooses or executes material steps towards a cyber objective, rather than only advising a human operator who directs each action.
+whyExists: |
+  Tool-using models can search, write code, authenticate, adapt to responses, and act across systems at machine speed. Security teams need language that distinguishes autonomous execution from ordinary AI-assisted analysis.
+misuse: |
+  Any attack containing generated code is called autonomous, while every incident involving an evaluation model is narrated as spontaneous rebellion. The useful questions are who set the goal, which steps the agent selected, what access it had, and where containment failed.
+practicalMeaning: |
+  Investigation requires agent traces, credentials, tool calls, network egress, human instructions, and the timeline of external effects. Prevention depends on isolation, least privilege, scoped tools, approval gates, monitoring, and tested shutdown paths.
+example: |
+  If an evaluation agent selects a target, obtains access, and modifies an external service without step-by-step human direction, autonomy is part of the incident classification.
+askNext:
+  - "Which attack steps did the agent choose or execute independently?"
+  - "What goal, tools, credentials, and network access was it given?"
+  - "Which containment or approval control failed before external impact?"
+related:
+  - "agent-sandbox-leakage"
+  - "egress-control"
+  - "agent-automation-controls"
+seeAlso:
+  - "Agent sandbox leakage"
+  - "Egress control"
+  - "Agent automation controls"
+difficulty: "advanced"
+technicalDepth: "high"
+hypeLevel: "severe"
+isVendorTerm: false
+publishedAt: "2026-07-27"
+updatedAt: "2026-07-27"
+warningLabel: "Autonomy requires evidence"
+tags:
+  - "cybersecurity"
+  - "agents"
+  - "containment"
+misunderstoodScore: 5
+translations:
+  - label: "what it usually means in reality"
+    text: "A goal-directed attack where the agent selected consequential steps, not merely a human using autocomplete badly."
+diagram: "agent-loop"
+---
+
+The incident report becomes shorter once the word autonomous is allowed to replace the permissions table. It also becomes less useful.

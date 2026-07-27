@@ -1,0 +1,53 @@
+---
+title: "Self-verifying agent"
+slug: "self-verifying-agent"
+letter: "S"
+categories:
+  - "Agents and workflows"
+  - "Safety and evaluation"
+  - "Model usage"
+aliases:
+  - "self-verifying AI workflow"
+  - "self-verifying agentic workflow"
+devilDefinition: |
+  An agent permitted to mark its own homework only after the examiner has been replaced by physics.
+plainDefinition: |
+  A self-verifying agent is an agent workflow that checks generated work against an independent source of truth such as a deterministic tool, test suite, simulator, formal constraint, or engineering analysis engine.
+whyExists: |
+  Long-running agents can make plausible mistakes early and compound them across later steps. Domain checks turn verification into part of the workflow instead of a ceremonial review after the damage has propagated.
+misuse: |
+  The label is applied when the same model merely rereads its answer or when passing a narrow test is treated as proof of general correctness. Self-critique is useful; independence is the part doing the verifying.
+practicalMeaning: |
+  The agent proposes an artefact, invokes a trusted checker, interprets failures, revises, and repeats within explicit limits. Teams still need coverage analysis, escalation rules, audit trails, and human responsibility for what the checker does not know.
+example: |
+  An EDA agent can generate a design change and validate it against deterministic simulation and verification tools before presenting the result.
+askNext:
+  - "What independent system supplies the verification signal?"
+  - "Which failure modes are outside that checker's coverage?"
+  - "When does the loop stop and escalate to a person?"
+related:
+  - "verification"
+  - "self-critique"
+  - "eval-harness"
+seeAlso:
+  - "Verification"
+  - "Self-critique"
+  - "Eval harness"
+difficulty: "intermediate"
+technicalDepth: "high"
+hypeLevel: "high"
+isVendorTerm: false
+publishedAt: "2026-07-27"
+updatedAt: "2026-07-27"
+tags:
+  - "agents"
+  - "verification"
+  - "engineering"
+misunderstoodScore: 5
+translations:
+  - label: "what it usually means in reality"
+    text: "An agent loop connected to a checker that does not share the model's confidence problem."
+diagram: "agent-loop"
+---
+
+The reassuring phrase is not self. It is verifying, followed closely by against what.

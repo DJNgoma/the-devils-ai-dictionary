@@ -1,0 +1,52 @@
+---
+title: "Large-load ride-through"
+slug: "large-load-ride-through"
+letter: "L"
+categories:
+  - "Infrastructure and deployment"
+  - "Economics and operations of AI"
+  - "Safety and evaluation"
+aliases:
+  - "data-centre ride-through"
+  - "large load ride through"
+devilDefinition: |
+  Teaching a data centre not to faint in unison and then return to consciousness all at once.
+plainDefinition: |
+  Large-load ride-through is the ability of a major electricity consumer, such as an AI data centre, to remain connected or degrade predictably during a brief grid disturbance and to restore demand in a controlled sequence.
+whyExists: |
+  Hyperscale data centres can draw power at grid-significant scale. If several sites disconnect together after a voltage or frequency disturbance, the sudden loss of demand can destabilise the system; uncontrolled reconnection can create a second shock.
+misuse: |
+  Ride-through is described as a larger battery or better uptime contract. The relevant problem is coordinated electrical behaviour across protection systems, backup generation, uninterruptible power, workload controls, and grid-operator rules.
+practicalMeaning: |
+  Operators need agreed voltage and frequency tolerances, protection settings, telemetry, staged reconnection, and tests showing how the facility behaves during faults. The grid needs the load to fail with manners.
+example: |
+  A fault that briefly removes gigawatts of data-centre demand makes ride-through a power-system requirement, not a facilities brochure item.
+askNext:
+  - "Which voltage and frequency disturbances must the site ride through?"
+  - "How are protection settings and backup systems coordinated with the grid operator?"
+  - "What prevents simultaneous reconnection after the disturbance?"
+related:
+  - "ai-data-centre"
+  - "power-constrained-ai"
+  - "project-camellia"
+seeAlso:
+  - "AI data centre"
+  - "Power-constrained AI"
+  - "Project Camellia"
+difficulty: "advanced"
+technicalDepth: "high"
+hypeLevel: "low"
+isVendorTerm: false
+publishedAt: "2026-07-27"
+updatedAt: "2026-07-27"
+tags:
+  - "power-grid"
+  - "data-centres"
+  - "resilience"
+misunderstoodScore: 4
+translations:
+  - label: "what it usually means in reality"
+    text: "Keeping a very large electrical load predictable when the grid has a bad thirty seconds."
+---
+
+Uptime was once a private ambition. At three gigawatts, it becomes a public electrical opinion.
