@@ -1,0 +1,52 @@
+---
+title: "Robotics data bottleneck"
+slug: "robotics-data-bottleneck"
+letter: "R"
+categories:
+  - "Model building"
+  - "Agents and workflows"
+  - "Safety and evaluation"
+aliases:
+  - "physical AI data bottleneck"
+  - "robot training data bottleneck"
+devilDefinition: |
+  The discovery that the internet contains fewer labelled examples of folding your laundry than of discussing it confidently.
+plainDefinition: |
+  The robotics data bottleneck is the shortage of diverse, task-relevant, high-quality embodied data for training and evaluating robots that perceive and act in the physical world.
+whyExists: |
+  Language and image models can learn from enormous digital corpora. Robot data is slower and costlier to collect because it involves hardware, environments, demonstrations, sensors, failures, safety constraints, and actions whose consequences do not remain inside a file.
+misuse: |
+  Every robotics limitation is blamed on data volume, and every new capture method is described as the missing unlock. More demonstrations do not repair poor task coverage, weak sensors, biased environments, unsafe policies, or labels that merely record a human being uncertain in several modalities.
+practicalMeaning: |
+  Developers combine teleoperation, egocentric video, direct manipulation, simulation, synthetic data, and specialised annotations. The hard work is measuring coverage, provenance, consent, transfer to real hardware, rare failures, and whether the collected signal improves the target task.
+example: |
+  A million hours of kitchen video may still teach little about the forces required to grasp an unfamiliar wet glass safely.
+askNext:
+  - "Which tasks, environments, bodies, and failure cases does the dataset cover?"
+  - "How were demonstrations collected, consented to, labelled, and quality-checked?"
+  - "What improvement transfers from the dataset to real hardware?"
+related:
+  - "physical-ai"
+  - "embodied-ai"
+  - "synthetic-data"
+seeAlso:
+  - "Physical AI"
+  - "Embodied AI"
+  - "Synthetic data"
+difficulty: "intermediate"
+technicalDepth: "high"
+hypeLevel: "high"
+isVendorTerm: false
+publishedAt: "2026-07-28"
+updatedAt: "2026-07-28"
+tags:
+  - "robotics"
+  - "training-data"
+  - "physical-ai"
+misunderstoodScore: 4
+translations:
+  - label: "what it usually means in reality"
+    text: "Robot learning lacks cheap, broad, trustworthy experience in the world where the robot must eventually work."
+---
+
+The robot requires experience. The warehouse requires insurance.

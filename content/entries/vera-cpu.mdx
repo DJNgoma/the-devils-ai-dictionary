@@ -1,0 +1,53 @@
+---
+title: "Vera CPU"
+slug: "vera-cpu"
+letter: "V"
+categories:
+  - "Infrastructure and deployment"
+  - "Product and vendor terms"
+  - "Model building"
+aliases:
+  - "NVIDIA Vera CPU"
+devilDefinition: |
+  NVIDIA's data-centre CPU, now helping design the next chip whose launch slide will make this one historical.
+plainDefinition: |
+  Vera CPU is NVIDIA's Arm-based data-centre processor for the Rubin generation of accelerated computing systems, designed for high-bandwidth, power-efficient work alongside NVIDIA GPUs.
+whyExists: |
+  AI systems and chip-design workloads need substantial general-purpose compute, memory bandwidth, data movement, and orchestration around accelerators. A tightly integrated CPU can improve system throughput and energy use rather than leaving every bottleneck to the GPU brochure.
+misuse: |
+  Gains on selected electronic-design-automation workloads are reported as universal CPU superiority. Performance depends on the application, compiler, memory behaviour, system configuration, and comparison baseline.
+practicalMeaning: |
+  NVIDIA is using Vera in its own chip-design workflows and reports improvements on selected verification and simulation jobs. Buyers still need workload-specific benchmarks, power measurements, software compatibility, availability, and total-system cost.
+example: |
+  A verification workload running faster on Vera does not establish the same gain for a database, compiler, or inference service.
+askNext:
+  - "Which exact workload, baseline, compiler, and system configuration produced the result?"
+  - "What are the power, memory, and total-system trade-offs?"
+  - "When is production hardware available in the required configuration?"
+related:
+  - "nvidia"
+  - "gpu"
+  - "helios-ai-rack"
+seeAlso:
+  - "NVIDIA"
+  - "GPU"
+  - "Helios AI rack"
+difficulty: "advanced"
+technicalDepth: "high"
+hypeLevel: "high"
+isVendorTerm: true
+publishedAt: "2026-07-28"
+updatedAt: "2026-07-28"
+vendorReferences:
+  - "NVIDIA"
+tags:
+  - "cpu"
+  - "data-centre"
+  - "eda"
+misunderstoodScore: 3
+translations:
+  - label: "what it usually means in reality"
+    text: "A data-centre CPU whose useful number is the result on your workload, not the adjective before architecture."
+---
+
+Eating one's own dog food sounds less dignified when the dog food is a server processor.

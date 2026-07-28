@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-07-27T05:24:10.130Z",
+  "updatedAt": "2026-07-28T12:20:33.182Z",
   "items": [
     {
       "slug": "capability-overhang",
@@ -6247,6 +6247,146 @@
       ],
       "addedAt": "2026-07-27T05:19:24.000Z",
       "publishedAt": "2026-07-27T05:24:10.130Z"
+    },
+    {
+      "slug": "open-secure-ai-alliance",
+      "label": "Open Secure AI Alliance",
+      "status": "published",
+      "notes": "NVIDIA's newly announced cross-industry alliance for sharing open defensive models, harnesses, datasets, and security tooling after the Hugging Face incident; distinguish an institution and its promised commons from security guarantees that participating vendors have not yet delivered.",
+      "diagramHint": null,
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Safety and evaluation",
+        "Product and vendor terms",
+        "Infrastructure and deployment"
+      ],
+      "relatedHints": [
+        "model-supply-chain",
+        "open-weight",
+        "autonomous-agent-cyberattack"
+      ],
+      "addedAt": "2026-07-28T12:05:29.000Z",
+      "publishedAt": "2026-07-28T12:20:33.182Z"
+    },
+    {
+      "slug": "mai-cyber-1-flash",
+      "label": "MAI-Cyber-1-Flash",
+      "status": "published",
+      "notes": "Microsoft's first cyber-specialised model, built for vulnerability discovery and used inside its MDASH agentic security system; keep the vendor's benchmark and cost claims separate from independent evidence of production coverage, remediation quality, and operational safety.",
+      "diagramHint": null,
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Product and vendor terms",
+        "Safety and evaluation",
+        "Model usage"
+      ],
+      "relatedHints": [
+        "cyber-jailbreak-severity",
+        "gold-eagle",
+        "autonomous-agent-cyberattack"
+      ],
+      "addedAt": "2026-07-28T12:05:29.000Z",
+      "publishedAt": "2026-07-28T12:20:33.182Z"
+    },
+    {
+      "slug": "microsoft-perception",
+      "label": "Microsoft Perception",
+      "status": "published",
+      "notes": "Microsoft's agentic security platform, also reported as Project Perception, which coordinates red, blue, and green agent teams to simulate attacks, find vulnerabilities, validate findings, and propose corrective action; do not confuse multi-agent workflow breadth with permission to remediate production systems unsupervised.",
+      "diagramHint": "agent-loop",
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Product and vendor terms",
+        "Agents and workflows",
+        "Safety and evaluation"
+      ],
+      "relatedHints": [
+        "agent-automation-controls",
+        "agent-sandbox-leakage",
+        "egress-control"
+      ],
+      "addedAt": "2026-07-28T12:05:29.000Z",
+      "publishedAt": "2026-07-28T12:20:33.182Z"
+    },
+    {
+      "slug": "shared-chat-indexing",
+      "label": "Shared-chat indexing",
+      "status": "published",
+      "notes": "The discovery of public-by-link AI conversations and artefacts by search engines, made current when Claude share links containing sensitive material appeared in Google results; explain why 'anyone with the link' is publication semantics unless crawler controls and access controls say otherwise.",
+      "diagramHint": null,
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Safety and evaluation",
+        "Cultural terms",
+        "Model usage"
+      ],
+      "relatedHints": [
+        "privacy",
+        "data-exfiltration-path",
+        "search-engine"
+      ],
+      "addedAt": "2026-07-28T12:05:29.000Z",
+      "publishedAt": "2026-07-28T12:20:33.182Z"
+    },
+    {
+      "slug": "ai-kill-switch-act",
+      "label": "AI Kill Switch Act",
+      "status": "published",
+      "notes": "The bipartisan US House proposal introduced after the OpenAI-Hugging Face incident to create federal authority and requirements for halting dangerous AI systems; distinguish the proposed legal and technical shutdown regime from a literal button, completed law, or proof that every deployed model can be stopped cleanly.",
+      "diagramHint": null,
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Safety and evaluation",
+        "Economics and operations of AI",
+        "Cultural terms"
+      ],
+      "relatedHints": [
+        "agent-automation-controls",
+        "dangerous-capability",
+        "autonomous-agent-cyberattack"
+      ],
+      "addedAt": "2026-07-28T12:05:29.000Z",
+      "publishedAt": "2026-07-28T12:20:33.182Z"
+    },
+    {
+      "slug": "vera-cpu",
+      "label": "Vera CPU",
+      "status": "published",
+      "notes": "NVIDIA's Arm-based data-centre CPU for the Rubin generation, now being deployed across the company's own EDA workflows and reported at up to 1.5 times faster on selected verification and simulation workloads; separate measured workload gains from a universal CPU-performance claim.",
+      "diagramHint": null,
+      "misunderstoodHint": 3,
+      "categoryHints": [
+        "Infrastructure and deployment",
+        "Product and vendor terms",
+        "Model building"
+      ],
+      "relatedHints": [
+        "nvidia",
+        "gpu",
+        "helios-ai-rack"
+      ],
+      "addedAt": "2026-07-28T12:05:29.000Z",
+      "publishedAt": "2026-07-28T12:20:33.182Z"
+    },
+    {
+      "slug": "robotics-data-bottleneck",
+      "label": "Robotics data bottleneck",
+      "status": "published",
+      "notes": "The shortage of diverse, task-relevant, embodied training data for physical AI, now driving teleoperation, egocentric video, synthetic simulation, public robot-interface experiments, and experimental brain-wave annotation; distinguish more data capture from proof that the resulting signals are useful, lawful, or representative.",
+      "diagramHint": null,
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Model building",
+        "Agents and workflows",
+        "Safety and evaluation"
+      ],
+      "relatedHints": [
+        "physical-ai",
+        "embodied-ai",
+        "synthetic-data"
+      ],
+      "addedAt": "2026-07-28T12:05:29.000Z",
+      "publishedAt": "2026-07-28T12:20:33.182Z"
     }
   ]
 }
