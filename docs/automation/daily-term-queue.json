@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-07-28T12:20:33.182Z",
+  "updatedAt": "2026-07-29T12:56:32.849Z",
   "items": [
     {
       "slug": "capability-overhang",
@@ -6387,6 +6387,146 @@
       ],
       "addedAt": "2026-07-28T12:05:29.000Z",
       "publishedAt": "2026-07-28T12:20:33.182Z"
+    },
+    {
+      "slug": "perplexity-personal-computer",
+      "label": "Perplexity Personal Computer",
+      "status": "published",
+      "notes": "Perplexity's general-purpose Windows digital worker spanning local files, Microsoft 365, and the web, with confirmations before consequential actions; distinguish broad desktop access and orchestration from reliable autonomy, and treat its permission surface as the product rather than a footnote.",
+      "diagramHint": "agent-loop",
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Product and vendor terms",
+        "Agents and workflows",
+        "Model usage"
+      ],
+      "relatedHints": [
+        "perplexity",
+        "computer-use-agent",
+        "personal-ai"
+      ],
+      "addedAt": "2026-07-29T12:41:28.000Z",
+      "publishedAt": "2026-07-29T12:56:32.849Z"
+    },
+    {
+      "slug": "pacing-the-frontier",
+      "label": "Pacing the Frontier",
+      "status": "published",
+      "notes": "The named campaign backed by more than a thousand AI workers asking the United States to support international technical and governance mechanisms capable of deliberately slowing automated AI progress; distinguish a governance proposal from a blanket ban, a completed treaty, or proof that frontier development is technically paceable today.",
+      "diagramHint": null,
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Safety and evaluation",
+        "Cultural terms",
+        "Economics and operations of AI"
+      ],
+      "relatedHints": [
+        "recursive-self-improvement",
+        "responsible-scaling",
+        "ai-governance-office"
+      ],
+      "addedAt": "2026-07-29T12:41:28.000Z",
+      "publishedAt": "2026-07-29T12:56:32.849Z"
+    },
+    {
+      "slug": "pangram",
+      "label": "Pangram",
+      "status": "published",
+      "notes": "The AI-origin detection company used by publishers and platforms to label generated or AI-assisted text and images, newly funded alongside Pangram 4 and Pangram Image; frame its results as probabilistic evidence with false-positive costs, not an authorship verdict delivered by typography.",
+      "diagramHint": null,
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Product and vendor terms",
+        "Safety and evaluation",
+        "Cultural terms"
+      ],
+      "relatedHints": [
+        "slop-filter",
+        "provenance-signal",
+        "watermarking"
+      ],
+      "addedAt": "2026-07-29T12:41:28.000Z",
+      "publishedAt": "2026-07-29T12:56:32.849Z"
+    },
+    {
+      "slug": "fish-audio",
+      "label": "Fish Audio",
+      "status": "published",
+      "notes": "The fast-growing open and hosted speech-generation ecosystem offering natural-language voice controls, cloning, API access, and enterprise services; distinguish the company and model stack from generic voice agents, and keep consent, likeness rights, latency, and commercial licensing in view.",
+      "diagramHint": null,
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Product and vendor terms",
+        "Model usage",
+        "Model building"
+      ],
+      "relatedHints": [
+        "voice-clone",
+        "speech-stack",
+        "voice-agent"
+      ],
+      "addedAt": "2026-07-29T12:41:28.000Z",
+      "publishedAt": "2026-07-29T12:56:32.849Z"
+    },
+    {
+      "slug": "data-centre-demand-response",
+      "label": "Data-centre demand response",
+      "status": "published",
+      "notes": "Contracted and compensated reduction of large data-centre electricity demand during grid shortages, made current by PJM's plan to curtail participating loads of at least 50 MW from June 2027; distinguish planned dispatchable load from transient fault ride-through, permanent capacity denial, or an ordinary outage.",
+      "diagramHint": null,
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Infrastructure and deployment",
+        "Economics and operations of AI",
+        "Safety and evaluation"
+      ],
+      "relatedHints": [
+        "ai-data-centre",
+        "power-constrained-ai",
+        "large-load-ride-through"
+      ],
+      "addedAt": "2026-07-29T12:41:28.000Z",
+      "publishedAt": "2026-07-29T12:56:32.849Z"
+    },
+    {
+      "slug": "ai-assisted-cryptanalysis",
+      "label": "AI-assisted cryptanalysis",
+      "status": "published",
+      "notes": "Using AI models and agent scaffolds to discover or improve attacks on cryptographic algorithms, newly demonstrated by Claude Mythos Preview against the undeployed HAWK candidate and reduced-round AES; state plainly that full AES was not broken and neither result requires production systems to change.",
+      "diagramHint": "agent-loop",
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Safety and evaluation",
+        "Agents and workflows",
+        "Model usage"
+      ],
+      "relatedHints": [
+        "claude-mythos-preview",
+        "gold-eagle",
+        "dangerous-capability"
+      ],
+      "addedAt": "2026-07-29T12:41:28.000Z",
+      "publishedAt": "2026-07-29T12:56:32.849Z"
+    },
+    {
+      "slug": "compute-commitment",
+      "label": "Compute commitment",
+      "status": "published",
+      "notes": "A multiyear contractual promise to buy cloud or accelerator capacity, highlighted by Recursive Superintelligence committing $410 million to AWS without an investment component; separate secured future access from prepaid usage, equity financing, actual utilisation, or proof that the reserved compute will produce useful models.",
+      "diagramHint": null,
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Economics and operations of AI",
+        "Infrastructure and deployment",
+        "Model building"
+      ],
+      "relatedHints": [
+        "neocloud",
+        "compute-governance",
+        "tokens-per-dollar"
+      ],
+      "addedAt": "2026-07-29T12:41:28.000Z",
+      "publishedAt": "2026-07-29T12:56:32.849Z"
     }
   ]
 }

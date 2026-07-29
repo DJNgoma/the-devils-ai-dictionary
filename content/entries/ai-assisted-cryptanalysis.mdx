@@ -1,0 +1,54 @@
+---
+title: "AI-assisted cryptanalysis"
+slug: "ai-assisted-cryptanalysis"
+letter: "A"
+categories:
+  - "Safety and evaluation"
+  - "Agents and workflows"
+  - "Model usage"
+aliases:
+  - "AI cryptanalysis"
+  - "LLM cryptanalysis"
+devilDefinition: |
+  Asking a model to find the weakness in the lock, then spending a week checking whether it merely attacked the diagram.
+plainDefinition: |
+  AI-assisted cryptanalysis uses AI models and agent scaffolds to discover, test, or improve mathematical attacks on cryptographic algorithms.
+whyExists: |
+  Cryptanalysis requires searching large spaces of mathematical ideas, implementations, experiments, and prior work. Models can generate and test candidate approaches at a scale that may extend expert research, especially on under-studied schemes.
+misuse: |
+  An improved attack on an undeployed candidate or reduced-round cipher becomes "AI broke encryption". Anthropic's reported results weakened HAWK and a seven-round AES variant; they did not break full AES or require production systems to change.
+practicalMeaning: |
+  Researchers need precise threat models, independent proofs and reproduction, novelty checks, disclosure, compute records, and expert review. The model can accelerate candidate discovery while moving the bottleneck to deciding which discoveries are true and important.
+example: |
+  Improving an attack on reduced-round AES is meaningful cryptographic research without being a practical attack on the AES protecting current systems.
+askNext:
+  - "Which exact cipher variant and security model does the attack cover?"
+  - "Has the result been independently reproduced and reviewed?"
+  - "Does it affect deployed systems, candidate standards, or only a research simplification?"
+related:
+  - "claude-mythos-preview"
+  - "gold-eagle"
+  - "dangerous-capability"
+seeAlso:
+  - "Claude Mythos Preview"
+  - "Gold Eagle"
+  - "Dangerous capability"
+difficulty: "advanced"
+technicalDepth: "high"
+hypeLevel: "severe"
+isVendorTerm: false
+publishedAt: "2026-07-29"
+updatedAt: "2026-07-29"
+warningLabel: "Full AES was not broken"
+tags:
+  - "cryptography"
+  - "security-research"
+  - "agentic-research"
+misunderstoodScore: 5
+translations:
+  - label: "what it usually means in reality"
+    text: "AI expanding the cryptanalyst's search, followed by humans expanding the verification queue."
+diagram: "agent-loop"
+---
+
+The cipher is not broken. The headline has nevertheless achieved plaintext.
