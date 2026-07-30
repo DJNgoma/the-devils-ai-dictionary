@@ -2,7 +2,7 @@
 
 This file is the running inventory for the current prerelease line between the
 live App Store build (`1.0.6`) and the current distributed Apple beta from
-this repo state (`1.2.0`, build `28`).
+this repo state (`1.2.0`, build `29`).
 
 Use it for three things:
 
@@ -148,7 +148,7 @@ deliberate suspicion:
 
 ## Current "What to Test" note
 
-The intended `en-US` App Store Connect note for build `28` is:
+The intended `en-US` App Store Connect note for build `29` is:
 
 ```text
 Please focus on the 1.2.0 iPhone beta behaviour in this build:
