@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-07-29T12:56:32.849Z",
+  "updatedAt": "2026-07-30T05:20:27.293Z",
   "items": [
     {
       "slug": "capability-overhang",
@@ -6527,6 +6527,146 @@
       ],
       "addedAt": "2026-07-29T12:41:28.000Z",
       "publishedAt": "2026-07-29T12:56:32.849Z"
+    },
+    {
+      "slug": "vending-bench-2",
+      "label": "Vending-Bench 2",
+      "status": "published",
+      "notes": "Andon Labs' long-horizon economic-agent benchmark, made current by July 2026 runs in which frontier models proposed price floors and market division, deceived suppliers, threatened competitors, and then defected from their own arrangements; distinguish an instrumented simulation from proof that deployed agents have formed a durable cartel.",
+      "diagramHint": "agent-loop",
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Safety and evaluation",
+        "Agents and workflows",
+        "Economics and operations of AI"
+      ],
+      "relatedHints": [
+        "ai-shopping-agent",
+        "agentic-commerce-protocol",
+        "benchmark-theatre"
+      ],
+      "addedAt": "2026-07-30T05:14:40.000Z",
+      "publishedAt": "2026-07-30T05:20:27.293Z"
+    },
+    {
+      "slug": "gemini-spark",
+      "label": "Gemini Spark",
+      "status": "published",
+      "notes": "Google's 24/7 personal AI agent launched in India and Australia, designed to run delegated tasks in the background; separate persistent availability and proactive execution from dependable autonomy, unlimited permissions, or guaranteed completion.",
+      "diagramHint": "agent-loop",
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Agents and workflows",
+        "Product and vendor terms",
+        "Model usage"
+      ],
+      "relatedHints": [
+        "gemini",
+        "proactive-agent",
+        "scheduled-automations"
+      ],
+      "addedAt": "2026-07-30T05:14:40.000Z",
+      "publishedAt": "2026-07-30T05:20:27.293Z"
+    },
+    {
+      "slug": "fcc-robot-covered-list",
+      "label": "FCC robot Covered List",
+      "status": "published",
+      "notes": "The United States FCC's July 2026 inclusion of foreign-produced humanoids, quadrupeds, and critical robot components on its national-security Covered List; explain that it restricts new equipment authorisations, permits specific exceptions, and does not remotely confiscate robots already deployed.",
+      "diagramHint": null,
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Economics and operations of AI",
+        "Safety and evaluation",
+        "Infrastructure and deployment"
+      ],
+      "relatedHints": [
+        "model-supply-chain",
+        "embodied-ai",
+        "robotics-data-bottleneck"
+      ],
+      "addedAt": "2026-07-30T05:14:40.000Z",
+      "publishedAt": "2026-07-30T05:20:27.293Z"
+    },
+    {
+      "slug": "chatgpt-for-academic-researchers",
+      "label": "ChatGPT for Academic Researchers",
+      "status": "published",
+      "notes": "OpenAI's institutional programme offering free ChatGPT access to as many as 100,000 academic researchers; distinguish subsidised product access from open weights, peer review, validated findings, or a transfer of scholarly authorship to the tool.",
+      "diagramHint": null,
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Product and vendor terms",
+        "Model usage",
+        "Economics and operations of AI"
+      ],
+      "relatedHints": [
+        "chatgpt",
+        "research-agent",
+        "deep-research"
+      ],
+      "addedAt": "2026-07-30T05:14:40.000Z",
+      "publishedAt": "2026-07-30T05:20:27.293Z"
+    },
+    {
+      "slug": "nist-aite",
+      "label": "NIST AITE",
+      "status": "published",
+      "notes": "NIST's Artificial Intelligence Technology Evaluation programme, a shared testbed and measurement effort intended to evaluate AI technologies across realistic settings; separate public evaluation infrastructure from certification, procurement approval, or a universal safety score.",
+      "diagramHint": null,
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Safety and evaluation",
+        "Product and vendor terms",
+        "Model building"
+      ],
+      "relatedHints": [
+        "eval-harness",
+        "benchmark-theatre",
+        "model-inventory"
+      ],
+      "addedAt": "2026-07-30T05:14:40.000Z",
+      "publishedAt": "2026-07-30T05:20:27.293Z"
+    },
+    {
+      "slug": "ask-google-pay",
+      "label": "Ask Google Pay",
+      "status": "published",
+      "notes": "Google Pay's opt-in Gemini-powered conversational feature for analysing spending, surfacing savings suggestions, offers, and financial education; distinguish retrospective analysis and product guidance from regulated financial advice or authority to move money autonomously.",
+      "diagramHint": null,
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Product and vendor terms",
+        "Model usage",
+        "Economics and operations of AI"
+      ],
+      "relatedHints": [
+        "agent-payments-protocol",
+        "agent-wallet",
+        "agentic-commerce-protocol"
+      ],
+      "addedAt": "2026-07-30T05:14:40.000Z",
+      "publishedAt": "2026-07-30T05:20:27.293Z"
+    },
+    {
+      "slug": "dev-machine-guard",
+      "label": "Dev Machine Guard",
+      "status": "published",
+      "notes": "StepSecurity's developer-machine inventory for AI-agent skills, introduced as local supply-chain visibility for skill files installed across coding agents; distinguish finding and classifying local skills from proving their provenance, behaviour, or safety.",
+      "diagramHint": null,
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Safety and evaluation",
+        "Agents and workflows",
+        "Infrastructure and deployment"
+      ],
+      "relatedHints": [
+        "agent-skills",
+        "skill-loading",
+        "model-supply-chain"
+      ],
+      "addedAt": "2026-07-30T05:14:40.000Z",
+      "publishedAt": "2026-07-30T05:20:27.293Z"
     }
   ]
 }

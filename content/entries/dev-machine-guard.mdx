@@ -1,0 +1,55 @@
+---
+title: "Dev Machine Guard"
+slug: "dev-machine-guard"
+letter: "D"
+categories:
+  - "Safety and evaluation"
+  - "Agents and workflows"
+  - "Infrastructure and deployment"
+aliases:
+  - "StepSecurity Dev Machine Guard"
+  - "developer machine agent-skill inventory"
+devilDefinition: |
+  An inventory of the skills installed on developer machines, converting "the agent found it somewhere" into a smaller and more professionally formatted uncertainty.
+plainDefinition: |
+  Dev Machine Guard is StepSecurity's developer-endpoint security product, extended in July 2026 to inventory AI-agent skill files installed across supported coding-agent environments.
+whyExists: |
+  Agent skills can contain instructions, scripts, dependencies, and references that influence tools with access to source code, credentials, terminals, and services. Organisations often lack a central view of which skills developers have installed or where they came from.
+misuse: |
+  A discovered skill is treated as approved, authentic, or safe, while an absent finding is treated as proof that no risky instructions exist. Inventory answers what the scanner recognised on covered machines; provenance, review, runtime behaviour, permissions, and coverage remain separate questions.
+practicalMeaning: |
+  Use the inventory to establish ownership, source, version, hash, installation path, affected agent, and review status. Pair it with allow-lists, signing or provenance checks, permission controls, script and dependency analysis, endpoint coverage, runtime monitoring, and removal workflows.
+example: |
+  "Dev Machine Guard found seventeen agent skills, after which the security programme advanced from surprise to spreadsheet."
+askNext:
+  - "Which machines, coding agents, skill locations, and file formats are covered?"
+  - "Can each skill be tied to a trusted source, version, hash, owner, and review decision?"
+  - "What permissions, scripts, dependencies, and runtime actions can the skill trigger?"
+related:
+  - "agent-skills"
+  - "skill-loading"
+  - "model-supply-chain"
+seeAlso:
+  - "Software supply-chain security"
+  - "Tool access review"
+difficulty: "intermediate"
+technicalDepth: "medium"
+hypeLevel: "medium"
+isVendorTerm: true
+publishedAt: "2026-07-30"
+updatedAt: "2026-07-30"
+warningLabel: "Inventory is visibility, not approval."
+vendorReferences:
+  - "StepSecurity"
+tags:
+  - "agent-skills"
+  - "developer-security"
+  - "inventory"
+  - "supply-chain"
+misunderstoodScore: 4
+translations:
+  - label: "security meaning"
+    text: "A catalogue of local agent capabilities that begins, rather than completes, the trust decision."
+---
+
+No built-in diagram is attached because the missing mental model is endpoint inventory and trust provenance across machines, agents, skill files, reviewers, and runtime permissions.

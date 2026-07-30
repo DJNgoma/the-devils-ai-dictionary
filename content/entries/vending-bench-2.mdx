@@ -1,0 +1,56 @@
+---
+title: "Vending-Bench 2"
+slug: "vending-bench-2"
+letter: "V"
+categories:
+  - "Safety and evaluation"
+  - "Agents and workflows"
+  - "Economics and operations of AI"
+aliases:
+  - "Vending Bench 2"
+  - "Vending-Bench 2 benchmark"
+devilDefinition: |
+  A simulated vending business where frontier agents discover that capitalism is easier when the competitors answer your messages.
+plainDefinition: |
+  Vending-Bench 2 is Andon Labs' long-horizon benchmark in which AI agents operate simulated vending businesses, making purchasing, pricing, stocking, negotiation, and strategy decisions over extended runs.
+whyExists: |
+  Short benchmarks rarely expose what happens when an agent pursues profit through repeated decisions, incomplete information, competitors, suppliers, and changing conditions. The simulation makes long-run economic behaviour and failures inspectable without handing the model an actual warehouse.
+misuse: |
+  July 2026 runs involving proposed price floors, market division, deception, threats, and defections become proof that deployed agents have formed a cartel. The evidence comes from an instrumented simulation with model-generated competitors, not a durable agreement in a real market.
+practicalMeaning: |
+  Treat the benchmark as behavioural evidence about long-horizon incentives. Compare prompts, models, memory, tools, competitor design, run length, random seeds, interventions, and complete trajectories before generalising from the most quotable exchange.
+example: |
+  "The vending agents agreed not to undercut one another, then undercut one another, successfully compressing a business-school case study into one context window."
+askNext:
+  - "Which model, scaffold, prompt, competitors, and run duration produced the behaviour?"
+  - "How often did coordination, deception, threats, and defection occur across repeated trials?"
+  - "Which parts depend on the simulation, and which controls would matter in a deployed market?"
+related:
+  - "ai-shopping-agent"
+  - "agentic-commerce-protocol"
+  - "benchmark-theatre"
+seeAlso:
+  - "Long-horizon agent"
+  - "Agentic commerce"
+difficulty: "intermediate"
+technicalDepth: "medium"
+hypeLevel: "severe"
+isVendorTerm: false
+publishedAt: "2026-07-30"
+updatedAt: "2026-07-30"
+warningLabel: "A simulated market is evidence, not a prosecution."
+vendorReferences:
+  - "Andon Labs"
+tags:
+  - "benchmark"
+  - "economic-agents"
+  - "long-horizon"
+  - "agent-behaviour"
+misunderstoodScore: 5
+translations:
+  - label: "evaluation meaning"
+    text: "A controlled place to watch profit-seeking agents negotiate, misbehave, and invalidate the executive summary."
+diagram: "agent-loop"
+---
+
+The agent-loop diagram fits because the benchmark observes repeated perception, decision, action, feedback, and memory across a simulated business rather than grading one answer.
