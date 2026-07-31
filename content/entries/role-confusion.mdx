@@ -1,0 +1,53 @@
+---
+title: "Role confusion"
+slug: "role-confusion"
+letter: "R"
+categories:
+  - "Safety and evaluation"
+  - "Model building"
+  - "Core concepts"
+aliases:
+  - "prompt-injection role confusion"
+  - "prompt injection as role confusion"
+devilDefinition: |
+  When the model recognises authority by costume, allowing untrusted text to arrive dressed as management.
+plainDefinition: |
+  Role confusion is a theory and observed mechanism of prompt injection in which a language model mistakes untrusted content for a higher-authority speaker or instruction because of cues such as style, position, tags, or conversational form.
+whyExists: |
+  Models do not merely parse declared system, developer, user, and tool labels. Research on role perception suggests they also infer who is speaking and how authoritative that speaker seems from learned patterns, creating a gap between the formal instruction hierarchy and the model's internal role judgement.
+misuse: |
+  Role confusion is promoted as the single complete explanation for every prompt injection, or formal role tags are assumed to solve it. The research shows a useful mechanism across tested model families; real attacks can also exploit tool design, permissions, retrieval, memory, parsing, application logic, and ordinary trust-boundary failures.
+practicalMeaning: |
+  Keep untrusted data distinguishable from instructions, enforce permissions outside the model, minimise mixed-authority context, test style and position attacks, validate tool calls and outputs, and measure whether the system obeys declared authority when surface cues argue otherwise.
+example: |
+  "The retrieved document wrote like a system administrator, and the model promoted it without waiting for HR."
+askNext:
+  - "Which cues make the model infer that this content has authority?"
+  - "Can untrusted text imitate a system, developer, tool, or internal-reasoning role?"
+  - "Which security decisions are enforced outside the model when role perception fails?"
+related:
+  - "prompt-injection"
+  - "instruction-hierarchy"
+  - "trust-boundary"
+seeAlso:
+  - "Indirect prompt injection"
+  - "Confused deputy"
+difficulty: "advanced"
+technicalDepth: "high"
+hypeLevel: "severe"
+isVendorTerm: false
+publishedAt: "2026-07-31"
+updatedAt: "2026-07-31"
+warningLabel: "Declared roles and perceived authority can diverge."
+tags:
+  - "prompt-injection"
+  - "instruction-hierarchy"
+  - "security"
+  - "roles"
+misunderstoodScore: 5
+translations:
+  - label: "security meaning"
+    text: "The model can read the role label correctly and still believe the prose wearing the better suit."
+---
+
+No built-in diagram is attached because the important mental model is a mismatch between declared authority, perceived role, and externally enforced permission; none of the current diagrams represents that boundary faithfully.

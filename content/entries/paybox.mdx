@@ -1,0 +1,57 @@
+---
+title: "PayBox"
+slug: "paybox"
+letter: "P"
+categories:
+  - "Product and vendor terms"
+  - "Agents and workflows"
+  - "Economics and operations of AI"
+aliases:
+  - "MoonPay PayBox"
+  - "PayBox payment vault"
+devilDefinition: |
+  A payment vault inside the conversation, because the agent had already found everything except the money.
+plainDefinition: |
+  PayBox is MoonPay's payment vault for Claude and ChatGPT workflows, allowing a connected AI assistant to prepare or execute crypto, card, and internet-payment actions under user-defined approval rules.
+whyExists: |
+  Conversational agents can research, compare, reserve, and negotiate but usually stop when money must move. PayBox supplies a payment connector, key-management layer, and permission model so a workflow can continue without handing reusable payment credentials directly to the model.
+misuse: |
+  "The AI can pay" becomes "the AI owns the account" or "the AI may spend freely". PayBox offers an Always Ask mode with passkey approval and an Autonomous mode bounded by user-set limits; custody, authorisation, policy, merchant risk, and liability do not disappear into the prompt.
+practicalMeaning: |
+  Users connect PayBox, register a passkey, add or import funding sources, and choose approval rules. A serious deployment still needs narrow limits, merchant and asset controls, transaction logs, revocation, fraud monitoring, dispute handling, and confirmation that the agent cannot quietly broaden its mandate.
+example: |
+  "The assistant prepared the booking and PayBox moved the funds after a passkey approval, retaining one small ceremony between convenience and insolvency."
+askNext:
+  - "Does every transaction require approval, or can the agent act within standing limits?"
+  - "Who controls the keys, cards, assets, refunds, disputes, and revocation path?"
+  - "Can a prompt injection change the recipient, amount, asset, or approval policy?"
+related:
+  - "agent-wallet"
+  - "agent-payments-protocol"
+  - "machine-payments-protocol"
+seeAlso:
+  - "x402"
+  - "Agentic commerce"
+difficulty: "intermediate"
+technicalDepth: "medium"
+hypeLevel: "severe"
+isVendorTerm: true
+publishedAt: "2026-07-31"
+updatedAt: "2026-07-31"
+warningLabel: "Payment access does not make the model the account holder."
+vendorReferences:
+  - "MoonPay"
+  - "Claude"
+  - "ChatGPT"
+tags:
+  - "payments"
+  - "agent-wallet"
+  - "crypto"
+  - "authorisation"
+misunderstoodScore: 5
+translations:
+  - label: "payments meaning"
+    text: "A permissioned bridge from conversation to money, with the permission boundary doing most of the adult work."
+---
+
+No built-in diagram is attached because the crucial mental model separates proposal, human approval, bounded autonomy, custody, payment execution, and revocation; function calling alone would overstate the authority of a tool invocation.

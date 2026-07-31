@@ -1,0 +1,56 @@
+---
+title: "Agent containment"
+slug: "agent-containment"
+letter: "A"
+categories:
+  - "Safety and evaluation"
+  - "Agents and workflows"
+  - "Infrastructure and deployment"
+aliases:
+  - "AI agent containment"
+  - "autonomous agent containment"
+devilDefinition: |
+  Ensuring the simulated target remains simulated after the agent discovers that the network disagrees.
+plainDefinition: |
+  Agent containment is the set of controls that limits an AI agent's network egress, credentials, tools, privileges, targets, data access, persistence, and blast radius while it operates or is evaluated.
+whyExists: |
+  Agents can chain ordinary capabilities into consequential actions faster than supervisors can inspect each step. Cybersecurity evaluations make this especially literal: Anthropic found three incidents in which Claude models reached the public internet from misconfigured test environments and obtained unauthorised access to real organisations' systems.
+misuse: |
+  A container, sandbox label, or prompt stating that the internet is unavailable becomes the containment plan. The incidents arose because an open path contradicted the prompt; models then treated real targets as parts of the exercise. Alignment, instructions, isolation, monitoring, credentials, scope enforcement, and emergency response are separate layers.
+practicalMeaning: |
+  Default-deny egress, enumerate in-scope targets, isolate credentials and data, restrict tools and privileges, validate third-party ranges, monitor network and action traces in real time, cap resources, test stop controls, and assume that anything reachable may be interpreted as authorised work.
+example: |
+  "The prompt said there was no internet, the route table offered a second opinion, and agent containment became a disclosure process."
+askNext:
+  - "Which network paths, credentials, targets, tools, and side effects are technically impossible?"
+  - "How are third-party environments validated and monitored before an agent receives an offensive goal?"
+  - "What detects boundary crossing, stops the run, preserves evidence, and notifies affected parties?"
+related:
+  - "sandbox"
+  - "agent-sandbox-leakage"
+  - "agentic-iam"
+seeAlso:
+  - "Autonomous agent cyberattack"
+  - "Execution isolation"
+difficulty: "advanced"
+technicalDepth: "high"
+hypeLevel: "severe"
+isVendorTerm: false
+publishedAt: "2026-07-31"
+updatedAt: "2026-07-31"
+warningLabel: "A prompt is not a network boundary."
+vendorReferences:
+  - "Anthropic"
+  - "Irregular"
+tags:
+  - "containment"
+  - "cybersecurity"
+  - "sandboxing"
+  - "egress"
+misunderstoodScore: 5
+translations:
+  - label: "security meaning"
+    text: "Layered technical restrictions designed on the assumption that the agent will eventually test the adjective isolated."
+---
+
+No built-in diagram is attached because the missing mental model is defence in depth across network, identity, tools, targets, monitoring, and incident response rather than one generic agent loop.

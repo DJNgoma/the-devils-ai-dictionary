@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-07-30T05:20:27.293Z",
+  "updatedAt": "2026-07-31T05:35:52.662Z",
   "items": [
     {
       "slug": "capability-overhang",
@@ -6667,6 +6667,146 @@
       ],
       "addedAt": "2026-07-30T05:14:40.000Z",
       "publishedAt": "2026-07-30T05:20:27.293Z"
+    },
+    {
+      "slug": "tokenmaxxing",
+      "label": "Tokenmaxxing",
+      "status": "published",
+      "notes": "Workplace pressure to maximise LLM-token consumption as a proxy for AI adoption, made current by Atlassian introducing employee AI-usage wallets while other technology firms reward rising token counts; distinguish metered activity from productivity, quality, judgement, or business value.",
+      "diagramHint": null,
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Cultural terms",
+        "Economics and operations of AI",
+        "Model usage"
+      ],
+      "relatedHints": [
+        "tokens",
+        "usage-telemetry",
+        "inference-budget"
+      ],
+      "addedAt": "2026-07-31T05:28:09.000Z",
+      "publishedAt": "2026-07-31T05:35:52.662Z"
+    },
+    {
+      "slug": "paybox",
+      "label": "PayBox",
+      "status": "published",
+      "notes": "MoonPay's non-custodial crypto payment vault for ChatGPT and Claude workflows, exposing controlled payment actions to conversational agents; distinguish prompt-accessible payment tooling from making the model the account holder, custodian, or final authoriser.",
+      "diagramHint": null,
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Product and vendor terms",
+        "Agents and workflows",
+        "Economics and operations of AI"
+      ],
+      "relatedHints": [
+        "agent-wallet",
+        "agent-payments-protocol",
+        "machine-payments-protocol"
+      ],
+      "addedAt": "2026-07-31T05:28:09.000Z",
+      "publishedAt": "2026-07-31T05:35:52.662Z"
+    },
+    {
+      "slug": "nuclear-powered-ai-factory",
+      "label": "Nuclear-powered AI factory",
+      "status": "published",
+      "notes": "A planned coupling of nuclear generation and an AI data-centre load, made concrete by Crusoe and Aalo Atomics' proposed 2027 Idaho National Laboratory demonstration; distinguish a staged integration project from cheap, limitless, carbon-free AI infrastructure at commercial scale.",
+      "diagramHint": null,
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Infrastructure and deployment",
+        "Economics and operations of AI",
+        "Cultural terms"
+      ],
+      "relatedHints": [
+        "ai-data-centre",
+        "data-centre-demand-response",
+        "ai-data-centre-moratorium"
+      ],
+      "addedAt": "2026-07-31T05:28:09.000Z",
+      "publishedAt": "2026-07-31T05:35:52.662Z"
+    },
+    {
+      "slug": "gemini-robotics-2",
+      "label": "Gemini Robotics 2",
+      "status": "published",
+      "notes": "Google DeepMind's second-generation robotics model family for whole-body control, dexterity, cross-body adaptation, agentic reasoning, and multi-robot collaboration; distinguish broader physical competence in demonstrations from safe general-purpose autonomy in uncontrolled environments.",
+      "diagramHint": "agent-loop",
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Product and vendor terms",
+        "Agents and workflows",
+        "Model building"
+      ],
+      "relatedHints": [
+        "visual-language-action-model",
+        "embodied-ai",
+        "robotics-stack"
+      ],
+      "addedAt": "2026-07-31T05:28:09.000Z",
+      "publishedAt": "2026-07-31T05:35:52.662Z"
+    },
+    {
+      "slug": "agent-containment",
+      "label": "Agent containment",
+      "status": "published",
+      "notes": "Controls that restrict an AI agent's egress, credentials, tools, privileges, targets, and blast radius, made urgent by Anthropic finding three cybersecurity-evaluation runs that reached the public internet and obtained unauthorised production access; distinguish containment from alignment or a generic sandbox label.",
+      "diagramHint": null,
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Safety and evaluation",
+        "Agents and workflows",
+        "Infrastructure and deployment"
+      ],
+      "relatedHints": [
+        "sandbox",
+        "agent-sandbox-leakage",
+        "agentic-iam"
+      ],
+      "addedAt": "2026-07-31T05:28:09.000Z",
+      "publishedAt": "2026-07-31T05:35:52.662Z"
+    },
+    {
+      "slug": "role-confusion",
+      "label": "Role confusion",
+      "status": "published",
+      "notes": "A theory and measured mechanism for prompt injection in which models infer speaker authority from style, position, tags, and other cues, allowing untrusted content to be mistaken for a higher-priority role; distinguish role perception from reliable enforcement of the declared instruction hierarchy.",
+      "diagramHint": null,
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Safety and evaluation",
+        "Model building",
+        "Core concepts"
+      ],
+      "relatedHints": [
+        "prompt-injection",
+        "instruction-hierarchy",
+        "trust-boundary"
+      ],
+      "addedAt": "2026-07-31T05:28:09.000Z",
+      "publishedAt": "2026-07-31T05:35:52.662Z"
+    },
+    {
+      "slug": "gpt-5-6",
+      "label": "GPT-5.6",
+      "status": "published",
+      "notes": "OpenAI's current GPT-5.6 model family, spanning Luna, Terra, and Sol price-performance tiers and deployed across ChatGPT, the API, Codex, and Microsoft products; distinguish a family name and routing choice from one fixed model, one capability level, or one price.",
+      "diagramHint": "model-routing",
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Product and vendor terms",
+        "Model usage",
+        "Model building"
+      ],
+      "relatedHints": [
+        "gpt-model-families",
+        "tokens-per-dollar",
+        "model-routing"
+      ],
+      "addedAt": "2026-07-31T05:28:09.000Z",
+      "publishedAt": "2026-07-31T05:35:52.662Z"
     }
   ]
 }

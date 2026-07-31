@@ -1,0 +1,57 @@
+---
+title: "Gemini Robotics 2"
+slug: "gemini-robotics-2"
+letter: "G"
+categories:
+  - "Product and vendor terms"
+  - "Agents and workflows"
+  - "Model building"
+aliases:
+  - "Google Gemini Robotics 2"
+  - "Gemini Robotics 2 model family"
+devilDefinition: |
+  Whole-body intelligence for robots, where the model finally gains limbs and the safety case gains appendices.
+plainDefinition: |
+  Gemini Robotics 2 is Google DeepMind's second-generation robotics model family for perception, reasoning, whole-body movement, dexterous manipulation, adaptation across robot forms, and coordinated physical tasks.
+whyExists: |
+  Many robot models handle either high-level planning or a narrow controller for one arm, gripper, or body. Gemini Robotics 2 aims to connect semantic understanding and agentic reasoning with coordinated physical control across richer tasks and different hardware.
+misuse: |
+  Successful demonstrations become safe general-purpose autonomy. A model that controls more of the body can also create more consequential failures; competence depends on sensors, actuators, training coverage, latency, calibration, environment, recovery, supervision, and the particular robot carrying the name.
+practicalMeaning: |
+  Evaluate complete task success, physical safety, force and speed limits, latency, recovery, cross-robot transfer, unseen environments, human proximity, operator control, and the boundary between model planning and conventional safety controllers.
+example: |
+  "Gemini Robotics 2 coordinated the humanoid's hands and feet, while the evaluation team coordinated the barriers, stop buttons, and adjectives."
+askNext:
+  - "Which model variant, robot body, sensors, controller, and task produced the demonstration?"
+  - "What remains under deterministic control, and what does the learned model decide?"
+  - "How does the system fail, stop, recover, and behave around people outside training conditions?"
+related:
+  - "visual-language-action-model"
+  - "embodied-ai"
+  - "robotics-stack"
+seeAlso:
+  - "Physical AI"
+  - "World model"
+difficulty: "advanced"
+technicalDepth: "high"
+hypeLevel: "high"
+isVendorTerm: true
+publishedAt: "2026-07-31"
+updatedAt: "2026-07-31"
+warningLabel: "Whole-body control is not general-purpose safety."
+vendorReferences:
+  - "Google DeepMind"
+  - "Gemini"
+tags:
+  - "robotics"
+  - "vla"
+  - "whole-body-control"
+  - "physical-ai"
+misunderstoodScore: 4
+translations:
+  - label: "robotics meaning"
+    text: "A broader learned control stack whose impressive movement still occurs inside a particular body, task, and safety envelope."
+diagram: "agent-loop"
+---
+
+The agent-loop diagram fits because the system repeatedly observes the physical environment, reasons about a task, acts through the robot, and uses new sensory feedback to continue or recover.
