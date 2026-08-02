@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-07-31T05:35:52.662Z",
+  "updatedAt": "2026-08-02T05:14:25.089Z",
   "items": [
     {
       "slug": "capability-overhang",
@@ -6807,6 +6807,145 @@
       ],
       "addedAt": "2026-07-31T05:28:09.000Z",
       "publishedAt": "2026-07-31T05:35:52.662Z"
+    },
+    {
+      "slug": "inference-price-war",
+      "label": "Inference price war",
+      "status": "published",
+      "notes": "The commercial race to cut model-serving prices, made current by DeepSeek's latest pricing; distinguish falling per-token rates from falling total AI spend, integration cost, or reliable value.",
+      "diagramHint": null,
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Economics and operations of AI",
+        "Infrastructure and deployment",
+        "Model usage"
+      ],
+      "relatedHints": [
+        "deepseek",
+        "cost-tier",
+        "high-volume-inference"
+      ],
+      "addedAt": "2026-08-02T05:08:44.000Z",
+      "publishedAt": "2026-08-02T05:14:25.089Z"
+    },
+    {
+      "slug": "abundant-intelligence",
+      "label": "Abundant intelligence",
+      "status": "published",
+      "notes": "OpenAI's economic and policy frame for intelligence becoming cheap and plentiful through compute, energy, infrastructure, and access; distinguish the ambition from measured affordability, reliability, equity, or sound judgement.",
+      "diagramHint": null,
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Economics and operations of AI",
+        "Infrastructure and deployment",
+        "Cultural terms"
+      ],
+      "relatedHints": [
+        "capability-overhang",
+        "cost-tier",
+        "high-volume-inference"
+      ],
+      "addedAt": "2026-08-02T05:08:44.000Z",
+      "publishedAt": "2026-08-02T05:14:25.089Z"
+    },
+    {
+      "slug": "chatgpt-for-excel",
+      "label": "ChatGPT for Excel",
+      "status": "published",
+      "notes": "OpenAI's spreadsheet-native assistant for analysis, formulas, and operational business work; distinguish workbook access and generated calculations from accounting assurance, provenance, or permission to trust the totals.",
+      "diagramHint": "function-calling",
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Product and vendor terms",
+        "Model usage",
+        "Economics and operations of AI"
+      ],
+      "relatedHints": [
+        "chatgpt",
+        "context-ai-office-suite",
+        "data-provenance"
+      ],
+      "addedAt": "2026-08-02T05:08:44.000Z",
+      "publishedAt": "2026-08-02T05:14:25.089Z"
+    },
+    {
+      "slug": "authentic-spotlight",
+      "label": "Authentic Spotlight",
+      "status": "published",
+      "notes": "Snapchat's recommendation and rewards boundary excluding fully AI-generated Spotlight videos; distinguish a platform monetisation rule from a universal ban on AI assistance or synthetic media.",
+      "diagramHint": null,
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Cultural terms",
+        "Economics and operations of AI",
+        "Safety and evaluation"
+      ],
+      "relatedHints": [
+        "synthetic-media",
+        "image-generation",
+        "data-provenance"
+      ],
+      "addedAt": "2026-08-02T05:08:44.000Z",
+      "publishedAt": "2026-08-02T05:14:25.089Z"
+    },
+    {
+      "slug": "gema-v-suno",
+      "label": "GEMA v Suno",
+      "status": "published",
+      "notes": "The German court ruling that Suno infringed copyright, a significant generative-music judgment whose national facts should not be inflated into a global ban or a universal answer on model training.",
+      "diagramHint": null,
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Safety and evaluation",
+        "Cultural terms",
+        "Economics and operations of AI"
+      ],
+      "relatedHints": [
+        "synthetic-media",
+        "data-provenance",
+        "model-licence"
+      ],
+      "addedAt": "2026-08-02T05:08:44.000Z",
+      "publishedAt": "2026-08-02T05:14:25.089Z"
+    },
+    {
+      "slug": "supabase-evals",
+      "label": "Supabase Evals",
+      "status": "published",
+      "notes": "Supabase's open benchmark for coding agents on realistic hosted and local Supabase tasks, MCP surfaces, CLI workflows, and state-based outcomes; distinguish product-specific task coverage from a general coding-agent league table or proof of production safety.",
+      "diagramHint": "agent-loop",
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Safety and evaluation",
+        "Agents and workflows",
+        "Product and vendor terms"
+      ],
+      "relatedHints": [
+        "coding-agent",
+        "eval-harness",
+        "benchmark-theatre"
+      ],
+      "addedAt": "2026-08-02T05:08:44.000Z",
+      "publishedAt": "2026-08-02T05:14:25.089Z"
+    },
+    {
+      "slug": "ai-standards-zero-draft",
+      "label": "AI Standards Zero Draft",
+      "status": "published",
+      "notes": "NIST's pilot publication of early standards text and templates for public-facing AI documentation; distinguish a zero draft and invitation for input from a final standard, certification, compliance safe harbour, or product approval.",
+      "diagramHint": null,
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Safety and evaluation",
+        "Infrastructure and deployment"
+      ],
+      "relatedHints": [
+        "nist-aite",
+        "model-card",
+        "model-inventory"
+      ],
+      "addedAt": "2026-08-02T05:08:44.000Z",
+      "publishedAt": "2026-08-02T05:14:25.089Z"
     }
   ]
 }

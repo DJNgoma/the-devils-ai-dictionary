@@ -1,0 +1,55 @@
+---
+title: "Supabase Evals"
+slug: "supabase-evals"
+letter: "S"
+categories:
+  - "Safety and evaluation"
+  - "Agents and workflows"
+  - "Product and vendor terms"
+aliases:
+  - "Supabase coding-agent benchmark"
+devilDefinition: |
+  A benchmark that lets coding agents demonstrate database competence in a controlled environment where production credentials have mercifully not been provided.
+plainDefinition: |
+  Supabase Evals is an open-source benchmark for evaluating coding agents on realistic Supabase tasks involving hosted and local environments, command-line workflows, MCP and tool interfaces, and state-based checks of the resulting system.
+whyExists: |
+  Coding-agent benchmarks often reward text patches or generic repository tasks while missing the external state, service configuration, schemas, permissions, and tooling involved in backend work. Product-grounded tasks can reveal whether an agent completes the operational job rather than merely producing plausible code.
+misuse: |
+  A product-specific score is treated as a universal ranking of coding agents, proof of production safety, or evidence that every tool path is equivalent. Results depend on task coverage, harness configuration, model and agent versions, permissions, environment fidelity, scoring rules, and whether repeated attempts are counted.
+practicalMeaning: |
+  Read the task set and evaluator before the leaderboard. Check which Supabase surfaces, agent versions, tools, spec versions, budgets, retries, and failure modes were tested; then supplement benchmark results with security, permission, reliability, cost, and organisation-specific acceptance tests.
+example: |
+  "The agent led Supabase Evals and was promoted directly to production, where the benchmark's missing customer table was delighted to meet it."
+askNext:
+  - "Which tasks, environments, agent versions, tools, budgets, and retries produced the score?"
+  - "Does evaluation inspect final service state, code text, intermediate actions, or all three?"
+  - "Which production risks, permissions, and organisation-specific workflows remain untested?"
+related:
+  - "coding-agent"
+  - "eval-harness"
+  - "benchmark-theatre"
+seeAlso:
+  - "State-based evaluation"
+  - "MCP"
+difficulty: "intermediate"
+technicalDepth: "medium"
+hypeLevel: "medium"
+isVendorTerm: true
+publishedAt: "2026-08-02"
+updatedAt: "2026-08-02"
+warningLabel: "Product coverage is not universal agent competence."
+vendorReferences:
+  - "Supabase"
+tags:
+  - "benchmarks"
+  - "coding-agents"
+  - "databases"
+  - "evaluation"
+misunderstoodScore: 4
+translations:
+  - label: "benchmark meaning"
+    text: "Evidence about selected agents completing selected Supabase tasks under selected conditions."
+diagram: "agent-loop"
+---
+
+The agent-loop diagram fits because the benchmark measures a cycle of task interpretation, tool action, observed service state, correction, and evaluated result.

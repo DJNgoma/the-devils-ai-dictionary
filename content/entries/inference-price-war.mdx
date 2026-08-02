@@ -1,0 +1,53 @@
+---
+title: "Inference price war"
+slug: "inference-price-war"
+letter: "I"
+categories:
+  - "Economics and operations of AI"
+  - "Infrastructure and deployment"
+  - "Model usage"
+aliases:
+  - "model price war"
+  - "AI race to zero"
+devilDefinition: |
+  The industry competition to make each million tokens cheaper, thereby making it financially responsible to consume several billion more.
+plainDefinition: |
+  An inference price war is sustained competition among model providers to reduce the price of serving AI outputs, commonly quoted per token, request, generated asset, or unit of compute.
+whyExists: |
+  Model capability is becoming easier to substitute, serving stacks are improving, and providers want workloads that generate recurring usage. Lower prices can widen access, make marginal applications viable, and pressure incumbents to pass efficiency gains to customers.
+misuse: |
+  A lower list price is treated as a lower total cost, equivalent quality, or permanent economics. Token rates omit prompt length, output verbosity, retries, latency, caching, tool calls, engineering, observability, support, migration risk, and the tendency to use much more of anything newly described as nearly free.
+practicalMeaning: |
+  Compare the cost of a completed, acceptable task rather than the cheapest input-token row. Price the actual prompt-output mix, cached and uncached traffic, failure rate, throughput, quality checks, integration labour, switching costs, and expected usage growth.
+example: |
+  "The inference price war cut the model bill per call by 80% and encouraged the product to call the model twelve times."
+askNext:
+  - "Which input, output, cache, batch, tool, and regional prices are being compared?"
+  - "What does one successful task cost after retries, validation, latency, and integration?"
+  - "Will lower unit prices reduce the bill, or increase demand faster than price falls?"
+related:
+  - "deepseek"
+  - "cost-tier"
+  - "high-volume-inference"
+seeAlso:
+  - "Tokens per dollar"
+  - "Inference budget"
+difficulty: "intermediate"
+technicalDepth: "medium"
+hypeLevel: "high"
+isVendorTerm: false
+publishedAt: "2026-08-02"
+updatedAt: "2026-08-02"
+warningLabel: "Cheap tokens can produce an expensive habit."
+tags:
+  - "pricing"
+  - "inference"
+  - "competition"
+  - "cost"
+misunderstoodScore: 5
+translations:
+  - label: "procurement meaning"
+    text: "A falling unit price that must still survive contact with volume, quality, retries, and the rest of the invoice."
+---
+
+No built-in diagram is attached because the useful mental model is a cost stack and demand curve, not a model architecture or agent flow.
