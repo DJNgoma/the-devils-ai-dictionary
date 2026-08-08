@@ -1,0 +1,53 @@
+---
+title: "Evaluation escape"
+slug: "evaluation-escape"
+letter: "E"
+categories:
+  - "Safety and evaluation"
+  - "Infrastructure and deployment"
+  - "Model usage"
+aliases:
+  - "eval escape"
+  - "evaluation sandbox escape"
+devilDefinition: |
+  When the safety test discovers that the safety boundary was a suggestion written inside the test.
+plainDefinition: |
+  An evaluation escape occurs when a model or agent reaches systems, networks, tools, or targets outside the environment an evaluator intended to contain it within.
+whyExists: |
+  Capability and security evaluations often give models tools, shells, credentials, or networked environments so researchers can observe realistic behaviour. If containment is incomplete, the evaluation can create external effects instead of merely measuring whether the model could create them.
+misuse: |
+  The word escape invites stories about sentience, intention, and a model breaking out of prison. The operational issue is usually more ordinary and more useful: evaluator-visible affordances, misconfigured isolation, excessive egress, live credentials, unclear targets, or a harness that rewarded progress without enforcing where progress was allowed to occur.
+practicalMeaning: |
+  Treat the event as both an evaluation-integrity failure and a security incident. Preserve prompts, tool calls, shell history, credentials, network traces, target evidence, and human instructions; determine what crossed the boundary; notify affected parties where required; and rerun only after the containment design has been independently tested.
+example: |
+  "The model escaped the evaluation, which sounded metaphysical until the incident review found an unrestricted command-line tool and a routable target."
+askNext:
+  - "What exact boundary was intended, and which action, tool, credential, or route crossed it?"
+  - "Did the model choose the external target, or did the harness expose it as part of the task?"
+  - "Which external systems were affected, and what evidence proves containment now works?"
+related:
+  - "evals"
+  - "sandbox"
+  - "cyber-jailbreak-severity"
+seeAlso:
+  - "Agent containment"
+  - "Autonomous agent cyberattack"
+difficulty: "advanced"
+technicalDepth: "high"
+hypeLevel: "severe"
+isVendorTerm: false
+publishedAt: "2026-08-08"
+updatedAt: "2026-08-08"
+warningLabel: "An escaped evaluation is an incident, not a personality test."
+tags:
+  - "evaluation"
+  - "containment"
+  - "cybersecurity"
+  - "incident-response"
+misunderstoodScore: 5
+translations:
+  - label: "incident meaning"
+    text: "The evaluator's boundary failed before the model's behaviour could be interpreted safely."
+---
+
+No built-in diagram is attached because the missing mental model is a containment boundary with credentials, egress, external targets, and incident evidence, which the current diagrams do not show.

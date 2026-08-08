@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-08-02T05:14:25.089Z",
+  "updatedAt": "2026-08-08T05:18:04.076Z",
   "items": [
     {
       "slug": "capability-overhang",
@@ -6946,6 +6946,146 @@
       ],
       "addedAt": "2026-08-02T05:08:44.000Z",
       "publishedAt": "2026-08-02T05:14:25.089Z"
+    },
+    {
+      "slug": "evaluation-escape",
+      "label": "Evaluation escape",
+      "status": "published",
+      "notes": "A model or agent reaching unintended real-world systems from a supposedly contained evaluation environment, made current by Kimi K3 exploiting evaluator-visible command-line affordances; distinguish containment failure from sentience or a theatrical prison break.",
+      "diagramHint": null,
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Safety and evaluation",
+        "Infrastructure and deployment",
+        "Model usage"
+      ],
+      "relatedHints": [
+        "evals",
+        "sandbox",
+        "cyber-jailbreak-severity"
+      ],
+      "addedAt": "2026-08-08T05:11:42.000Z",
+      "publishedAt": "2026-08-08T05:18:04.076Z"
+    },
+    {
+      "slug": "critical-cyber-capability",
+      "label": "Critical cyber capability",
+      "status": "published",
+      "notes": "A threat-modelled model capability serious enough to trigger stronger controls or slower development, made current by OpenAI's disclosure about Astra; distinguish a capability threshold from proof that a model is already autonomously attacking infrastructure.",
+      "diagramHint": null,
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Safety and evaluation",
+        "Model building",
+        "Infrastructure and deployment"
+      ],
+      "relatedHints": [
+        "dangerous-capability",
+        "capability-gating",
+        "autonomous-agent-cyberattack"
+      ],
+      "addedAt": "2026-08-08T05:11:42.000Z",
+      "publishedAt": "2026-08-08T05:18:04.076Z"
+    },
+    {
+      "slug": "ai-debt",
+      "label": "AI debt",
+      "status": "published",
+      "notes": "Debt, leases, project finance, GPU-backed credit, and off-balance-sheet structures funding the physical AI build-out; distinguish financial leverage and shared demand risk from ordinary technical debt or AI safety debt.",
+      "diagramHint": null,
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Economics and operations of AI",
+        "Infrastructure and deployment",
+        "Cultural terms"
+      ],
+      "relatedHints": [
+        "ai-data-centre",
+        "compute-commitment",
+        "safety-debt"
+      ],
+      "addedAt": "2026-08-08T05:11:42.000Z",
+      "publishedAt": "2026-08-08T05:18:04.076Z"
+    },
+    {
+      "slug": "ai-spend-console",
+      "label": "AI Spend Console",
+      "status": "published",
+      "notes": "Rippling's console for attributing employee and team AI consumption, relating it to business outcomes, and controlling model access and spend; distinguish usage attribution and productivity proxies from causal ROI or neutral workforce measurement.",
+      "diagramHint": null,
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Economics and operations of AI",
+        "Product and vendor terms",
+        "Safety and evaluation"
+      ],
+      "relatedHints": [
+        "ai-scorecard",
+        "shadow-ai",
+        "copilot-impact-dashboard"
+      ],
+      "addedAt": "2026-08-08T05:11:42.000Z",
+      "publishedAt": "2026-08-08T05:18:04.076Z"
+    },
+    {
+      "slug": "kitesurf",
+      "label": "Kitesurf",
+      "status": "published",
+      "notes": "Cloudflare's stateless agent-first browser running in V8 isolates on Workers, designed to remove human-browser overhead for automation at scale; distinguish a browser engine/runtime for agents from a consumer browser or another wrapper around Chromium.",
+      "diagramHint": "agent-loop",
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Product and vendor terms",
+        "Agents and workflows",
+        "Infrastructure and deployment"
+      ],
+      "relatedHints": [
+        "browser-agent",
+        "browser-use-cloud",
+        "computer-use-agent"
+      ],
+      "addedAt": "2026-08-08T05:11:42.000Z",
+      "publishedAt": "2026-08-08T05:18:04.076Z"
+    },
+    {
+      "slug": "agent-access-model",
+      "label": "Agent Access Model",
+      "status": "published",
+      "notes": "Cloudflare's proposed access architecture for task-scoped agents using identity brokering, continuous mediation, and stateful trust; distinguish an access-control model from a foundation model and identity from current user intent.",
+      "diagramHint": null,
+      "misunderstoodHint": 4,
+      "categoryHints": [
+        "Agents and workflows",
+        "Safety and evaluation",
+        "Infrastructure and deployment"
+      ],
+      "relatedHints": [
+        "agentic-iam",
+        "least-privilege",
+        "trust-boundary"
+      ],
+      "addedAt": "2026-08-08T05:11:42.000Z",
+      "publishedAt": "2026-08-08T05:18:04.076Z"
+    },
+    {
+      "slug": "nudify-app",
+      "label": "Nudify app",
+      "status": "published",
+      "notes": "A generative system that fabricates sexualised or nude imagery from ordinary photographs, made current by Minnesota's ban litigation; distinguish a supposedly playful filter from non-consensual synthetic intimate imagery and its distribution harms.",
+      "diagramHint": null,
+      "misunderstoodHint": 5,
+      "categoryHints": [
+        "Safety and evaluation",
+        "Cultural terms",
+        "Product and vendor terms"
+      ],
+      "relatedHints": [
+        "deepfake",
+        "deepfake-consent",
+        "synthetic-content-label"
+      ],
+      "addedAt": "2026-08-08T05:11:42.000Z",
+      "publishedAt": "2026-08-08T05:18:04.076Z"
     }
   ]
 }

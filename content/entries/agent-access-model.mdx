@@ -1,0 +1,54 @@
+---
+title: "Agent Access Model"
+slug: "agent-access-model"
+letter: "A"
+categories:
+  - "Agents and workflows"
+  - "Safety and evaluation"
+  - "Infrastructure and deployment"
+aliases:
+  - "task-scoped agent access model"
+devilDefinition: |
+  An access architecture for proving that the agent is itself, while continuing the harder work of proving it should still be doing this.
+plainDefinition: |
+  The Agent Access Model is Cloudflare's proposed security architecture for task-scoped agents, combining identity brokering, continuous mediation, and stateful trust so access can change as an agent acts and task context evolves.
+whyExists: |
+  Traditional access systems assume a relatively stable human session or workload identity. Agents can cross services, use delegated credentials, change plans, invoke tools, and accumulate risk during a task. Access decisions therefore need more context than a valid token issued near the beginning.
+misuse: |
+  The name is mistaken for another foundation model, while strong agent identity is treated as proof of current user intent. An identified agent can still be confused, injected, over-privileged, operating on stale instructions, or faithfully completing a task whose authority should have expired three steps ago.
+practicalMeaning: |
+  Bind access to a task, user delegation, identity, tools, resources, time, risk, and observable state. Broker credentials instead of handing them over broadly; mediate consequential calls continuously; reduce or revoke authority as context changes; and preserve enough evidence to explain why each action was permitted.
+example: |
+  "The Agent Access Model confirmed which agent made the purchase and, after further configuration, whether the user had asked for one."
+askNext:
+  - "Which user, task, purpose, resource, tool, and time window define the agent's authority?"
+  - "What new state or risk causes access to narrow, pause, require approval, or end?"
+  - "Are credentials brokered per action, and can every decision be attributed and reconstructed?"
+related:
+  - "agentic-iam"
+  - "least-privilege"
+  - "trust-boundary"
+seeAlso:
+  - "Workload identity"
+  - "Confused deputy"
+difficulty: "advanced"
+technicalDepth: "high"
+hypeLevel: "medium"
+isVendorTerm: true
+publishedAt: "2026-08-08"
+updatedAt: "2026-08-08"
+warningLabel: "Identity proves who acted, not whether the action remains intended."
+vendorReferences:
+  - "Cloudflare"
+tags:
+  - "identity"
+  - "access-control"
+  - "agents"
+  - "trust"
+misunderstoodScore: 4
+translations:
+  - label: "security meaning"
+    text: "Access that follows the task's changing authority instead of trusting one token until everyone regrets the session lifetime."
+---
+
+No built-in diagram is attached because the defining mental model requires an identity broker, continuous policy mediation, changing task state, and revocation boundaries.

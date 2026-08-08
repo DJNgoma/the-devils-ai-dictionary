@@ -1,0 +1,57 @@
+---
+title: "Kitesurf"
+slug: "kitesurf"
+letter: "K"
+categories:
+  - "Product and vendor terms"
+  - "Agents and workflows"
+  - "Infrastructure and deployment"
+aliases:
+  - "Cloudflare Kitesurf"
+  - "Kitesurf browser"
+devilDefinition: |
+  A browser built for agents, relieved of the costly human requirements to see the page, enjoy the font, or know what was clicked.
+plainDefinition: |
+  Kitesurf is Cloudflare's stateless, agent-first browser runtime built on V8 isolates and Workers for retrieving, rendering, inspecting, and interacting with web content at automation scale.
+whyExists: |
+  Conventional browser automation inherits a large human-browser stack even when an agent mainly needs structured page state, screenshots, navigation, and controlled actions. A lighter cloud-native runtime can reduce startup cost, memory, coordination, and infrastructure overhead across many concurrent sessions.
+misuse: |
+  It is described as a consumer browser, a universal replacement for Chromium, or proof that browser automation is now reliable. Agent-facing browsers still meet authentication, bot controls, changing interfaces, scripts, downloads, sensitive data, legal restrictions, and consequential actions whose speed does not improve their judgement.
+practicalMeaning: |
+  Evaluate supported web features, isolation, state persistence, storage, networking, credentials, egress, observability, concurrency, pricing, compatibility, and failure recovery. Put approval and evidence around writes, purchases, submissions, messages, and account changes instead of allowing runtime efficiency to widen authority silently.
+example: |
+  "Kitesurf made a thousand browser sessions economical, allowing the approval bottleneck to become the organisation's final scarce resource."
+askNext:
+  - "Which browser features, protocols, sites, and interaction patterns are supported or deliberately absent?"
+  - "How are sessions, credentials, storage, network access, traces, and failures isolated?"
+  - "Which actions require approval or read-back before the agent may continue?"
+related:
+  - "browser-agent"
+  - "browser-use-cloud"
+  - "computer-use-agent"
+seeAlso:
+  - "Browser automation"
+  - "Agent containment"
+difficulty: "intermediate"
+technicalDepth: "medium"
+hypeLevel: "high"
+isVendorTerm: true
+publishedAt: "2026-08-08"
+updatedAt: "2026-08-08"
+warningLabel: "A cheaper browser session is not a safer browser action."
+vendorReferences:
+  - "Cloudflare"
+  - "Cloudflare Workers"
+tags:
+  - "browser"
+  - "agents"
+  - "automation"
+  - "runtime"
+misunderstoodScore: 4
+translations:
+  - label: "runtime meaning"
+    text: "A browser-shaped execution surface optimised for agents rather than another browser asking humans to change their default."
+diagram: "agent-loop"
+---
+
+The agent-loop diagram fits because Kitesurf repeatedly turns an agent's intent into web actions, page observations, revised choices, and results. It does not imply those actions are authorised.
