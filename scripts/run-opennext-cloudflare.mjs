@@ -120,7 +120,9 @@ function stripCacheExtension(relativeCachePath) {
   return relativeCachePath
     .slice(0, -".cache".length)
     .split(path.sep)
-    .join("/");
+    .join("/")
+    // OpenNext now groups routes under a cache type and build hash.
+    .replace(/^route-cache\/APP_(?:PAGE|ROUTE)\/[a-f0-9]{64}\/\$\//, "");
 }
 
 async function writeRouteBodyAsset(routePath, body) {
