@@ -9,6 +9,7 @@ import {
 } from "node:fs/promises";
 import path from "node:path";
 import { spawn } from "node:child_process";
+import { assertOgRendererExcludedFromWorker } from "./cloudflare-release-gate.mjs";
 
 const args = process.argv.slice(2);
 
@@ -326,9 +327,10 @@ async function patchUnusedOgExternalImport() {
   const matches = handlerSource.match(ogImportBranch) ?? [];
 
   if (matches.length === 0) {
-    throw new Error(
-      "OpenNext @vercel/og external-import branch was not found.",
-    );
+    // Newer bundles can omit the legacy branch entirely. Verify the output
+    // before skipping the rewrite so unexpected renderer imports still fail.
+    console.log(assertOgRendererExcludedFromWorker(projectRoot));
+    return;
   }
 
   const patchedSource = handlerSource.replace(
