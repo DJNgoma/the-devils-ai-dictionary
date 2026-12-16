@@ -15,6 +15,9 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
-          node-version: 24
+          node-version: 22
       - run: npm ci --ignore-scripts --no-fund --no-audit
       - run: npm audit --omit=dev --audit-level=high
+      - run: npm run test:ci
+      - run: npm run build:cf
+      - run: npm run release-gate:cf:built
