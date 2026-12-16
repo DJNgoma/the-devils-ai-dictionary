@@ -2382,15 +2382,14 @@ private final class NativeAppReviewManager {
     }
 
     private func activeWindowScene() -> UIWindowScene? {
-        UIApplication.shared.connectedScenes
+        let foregroundScenes = UIApplication.shared.connectedScenes
             .compactMap { $0 as? UIWindowScene }
-            .first { scene in
-                scene.activationState == .foregroundActive &&
-                    scene.windows.contains(where: \.isKeyWindow)
-            } ??
-            UIApplication.shared.connectedScenes
-                .compactMap { $0 as? UIWindowScene }
-                .first { $0.activationState == .foregroundActive }
+            .filter { $0.activationState == .foregroundActive }
+
+        let keyScene = foregroundScenes.first { scene in
+            scene.windows.contains { $0.isKeyWindow }
+        }
+        return keyScene ?? foregroundScenes.first
     }
     #endif
 }
