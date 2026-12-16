@@ -142,7 +142,7 @@ jobs:
   android-build:
     needs: changes
     if: needs.changes.outputs.android == 'true' || needs.changes.outputs.full_matrix == 'true'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v6
@@ -165,8 +165,8 @@ jobs:
           ./swiftly init --quiet-shell-followup --skip-install --assume-yes
           . "${SWIFTLY_HOME_DIR:-$HOME/.local/share/swiftly}/env.sh"
           hash -r
-          swiftly install 6.3
-          swiftly use 6.3
+          swiftly install 6.3.3
+          swiftly use 6.3.3
           swift --version
           swift --version | grep -E 'swift-6\.3(\.[0-9]+)?-RELEASE'
           SWIFT_RELEASE_VERSION="$(swift --version | sed -n 's/^Swift version \([0-9][0-9.]*\).*/\1/p')"
@@ -206,7 +206,9 @@ jobs:
   ios-build:
     needs: changes
     if: needs.changes.outputs.apple == 'true' || needs.changes.outputs.full_matrix == 'true'
-    runs-on: macos-latest
+    runs-on: macos-15
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.3.app/Contents/Developer
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v6
@@ -219,7 +221,9 @@ jobs:
   shared-swift-core:
     needs: changes
     if: needs.changes.outputs.shared_swift_core == 'true' || needs.changes.outputs.full_matrix == 'true'
-    runs-on: macos-latest
+    runs-on: macos-15
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.3.app/Contents/Developer
     steps:
       - uses: actions/checkout@v6
       - run: npm run swift-core:test
