@@ -21,8 +21,7 @@
     ],
     "paths": {
       // OpenNext moves the original proxy here while compiling its middleware shim.
-      "@/proxy": ["./src/proxy.ts", "./.open-next-tmp/proxy.ts"],
-      "@/*": ["./src/*"]
+      "@/*": ["./src/*", "./.open-next-tmp/*"]
     }
   },
   "include": [
