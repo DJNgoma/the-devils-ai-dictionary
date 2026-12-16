@@ -9,6 +9,7 @@ import {
 } from "node:fs/promises";
 import path from "node:path";
 import { spawn } from "node:child_process";
+import { patchUnusedOgExternalImportSource } from "./opennext-og-import-patch.mjs";
 
 const args = process.argv.slice(2);
 
@@ -119,7 +120,9 @@ function stripCacheExtension(relativeCachePath) {
   return relativeCachePath
     .slice(0, -".cache".length)
     .split(path.sep)
-    .join("/");
+    .join("/")
+    // OpenNext now groups routes under a cache type and build hash.
+    .replace(/^route-cache\/APP_(?:PAGE|ROUTE)\/[a-f0-9]{64}\/\$\//, "");
 }
 
 async function writeRouteBodyAsset(routePath, body) {
@@ -322,24 +325,23 @@ async function patchWorkerForPrerenderedAssets() {
 
 async function patchUnusedOgExternalImport() {
   const handlerSource = await readFile(defaultHandlerPath, "utf8");
-  const ogImportBranch = /([A-Za-z_$][\w$]*)==="next\/dist\/compiled\/@vercel\/og\/index\.node\.js"\?([A-Za-z_$][\w$]*)=await import\("next\/dist\/compiled\/@vercel\/og\/index\.edge\.js"\):\2=await import\(\1\)/g;
-  const matches = handlerSource.match(ogImportBranch) ?? [];
+  const result = patchUnusedOgExternalImportSource(handlerSource);
 
-  if (matches.length === 0) {
-    throw new Error(
-      "OpenNext @vercel/og external-import branch was not found.",
-    );
+  if (result.handlerSource !== handlerSource) {
+    await writeFile(defaultHandlerPath, result.handlerSource, "utf8");
   }
 
-  const patchedSource = handlerSource.replace(
-    ogImportBranch,
-    (_match, requestedModule, importedModule) =>
-      `${importedModule}=await import(${requestedModule})`,
-  );
-  await writeFile(defaultHandlerPath, patchedSource, "utf8");
-  console.log(
-    `Removed ${matches.length} unused @vercel/og renderer imports from the Worker handler.`,
-  );
+  if (result.historicalPatchCount > 0) {
+    console.log(
+      `Removed ${result.historicalPatchCount} unused @vercel/og renderer imports from the Worker handler.`,
+    );
+  } else if (result.safeThrowStubCount > 0) {
+    console.log(
+      `OpenNext already guards ${result.safeThrowStubCount} @vercel/og renderer imports with throw stubs.`,
+    );
+  } else {
+    console.log("OpenNext emitted no @vercel/og renderer imports.");
+  }
 }
 
 async function installPrerenderedWorkerFastPath() {

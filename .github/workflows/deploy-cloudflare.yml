@@ -63,6 +63,7 @@ jobs:
               - 'scripts/generate-content-index-fallback.rb'
               - 'scripts/generate-missing-reference-entries.mjs'
               - 'scripts/publish-mobile-catalog.mjs'
+              - 'scripts/opennext-og-import-patch.mjs'
               - 'scripts/run-opennext-cloudflare.mjs'
               - 'scripts/shared-versioning.mjs'
               - 'scripts/sync-version.mjs'

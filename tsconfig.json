@@ -20,7 +20,8 @@
       }
     ],
     "paths": {
-      "@/*": ["./src/*"]
+      // OpenNext moves the original proxy here while compiling its middleware shim.
+      "@/*": ["./src/*", "./.open-next-tmp/*"]
     }
   },
   "include": [
